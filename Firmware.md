@@ -1,8 +1,7 @@
 ZX Spectrum Diagnostics
 =======================
 
-By Brendan Alford
-brendanalford@eircom.net
+By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith
 and archived at http://www.comportec.de/diag/www.alioth.net/Projects/Spectrum-Diag/
