@@ -1,21 +1,20 @@
 Diagnostic Board Flash Utility
 ==============================
 
-By Brendan Alford
-brendanalford@eircom.net
+By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith
 and archived at http://www.comportec.de/diag/www.alioth.net/Projects/Spectrum-Diag/
 
 
-1.  INTRODUCTION
+# Introduction
 
 The Diagnostic Board, as it uses Flash memory, is capable of being programmed by
 the Spectrum it is connected to. The Flash utility is provided to aid users in 
 managing ROM images written to the flash memory.
 
 
-2.  HOW TO BUILD
+# How to Build
 
 The utility is structured such that it can be built using the sjasmplus assembler.
 Assuming sjasmplus is on your path, all that needs to be done is to run the build.bat 
@@ -23,7 +22,7 @@ batch file which will build the flash utility, which will be named 'flashutil.bi
 and a version designed to live in the flash memory itself, named 'flashutilrom.bin'.
 
 
-3.  HOW TO USE
+# How to Use
 
 You'll need either a tape containing an audio version of flashutil.tap, flashutilrom.tap
 (from the FlashUtils/bin directory) and testrom.tap (from the /bin directory), or you'll 
@@ -82,7 +81,7 @@ to live in page 4, so press 4. Now the flash utility is in ROM...
 The last step put the flash utility in page 4, so it's always there whenever you want to change 
 the contents of ROM pages. Start the flash utility from ZX BASIC by typing:
 
-OUT 31,36
+    OUT 31,36
 
 This works from either 48K or 128K BASIC. Note that it copies the flash utility to RAM at 
 address 57344 (and will overwrite anything that's sitting there). The flash utility will not 
@@ -115,14 +114,14 @@ for this very eventuality ... It's probably easier to start ROM games with the f
 so you don't need to work out the proper OUT command!
 
 
-3.1.  LOADING THE TEST ROM
+## Loading the Test ROM
 
 Next, LOAD "" CODE again, and play the testrom.tap file. Invoke the flash utility with 
 OUT 31,36, and choose W to write a page. Choose page 0. This will write the contents of RAM at 
 address 32768 (which now contain the 48K test ROM) to page 0.
 
 
-3.2. ADDING NEW ROMS TO THE FLASH CHIP
+## Adding New ROMS to the Flash Chip
 
 You can now put any ROM image you like in any of the pages. This can be alternative BASIC ROMs, 
 or Interface 2 game ROMs, or other testing ROMs such as the Spectrum 128K memory tester. You 
@@ -133,7 +132,7 @@ As it stands, the flash utility is extremely simple, and doesn't record what you
 just keep a note of it. Next some common tasks you may want to do are listed.
 
 
-3.3. ERASING SECTORS 
+## Erasing Sectors 
 
 Flash doesn't work like RAM - you can't just arbitrarily change values in memory. It's more like 
 EPROM - you have to erase it before you can change it. For example, if you want to change the 
@@ -183,14 +182,14 @@ RAM at address 32768, and use the normal programming menu to program a new page 
 Do this for as many pages as you need to copy.
 
 
-3.4 PROGRAMMING A PAGE WITH A USABLE ROM 
+## Programming a Page with a Usable ROM 
 
 The 'w' option on the main menu will write a 16K page. It writes whatever is in RAM at address 
 32768 and 16K long into the selected flash page. You just need to turn whatever it is you want 
 to write into a TZX or TAP file, which you then play to the Spectrum, loading at address 32768. 
 
 
-3.5. CHANGING THE BOOTABLE ROM IMAGE
+## Changing the Bootable ROM Image
 
 The ROM that gets booted if the jumper is set to 'Flash' is whatever is in page 0. You may want 
 to change this at some point, either to update the test ROM designed for this board, or to use 
@@ -199,8 +198,6 @@ for example having the 48K tester in page 8, and a 128K tester in page 9.
 
 When the need to change the ROM in page 0 arises, the following procedure can be used:
 
-    Erase sector 0
-    Use option 'y' (Copy a 16K page to RAM) with the desired ROM image.
-    Use option 'w' to program a 16K flash page.
-
-
+-Erase sector 0
+-Use option 'y' (Copy a 16K page to RAM) with the desired ROM image.
+-Use option 'w' to program a 16K flash page.
