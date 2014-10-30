@@ -102,7 +102,7 @@ the message 'Unknown ROM' and the user will be prompted to select the type of ma
 The upper 32K of memory is then tested using the same test routines that were used for the lower 16K. 
 Any failures for a particular test are noted, and the IC's responsible for the failure are displayed.
 
-![Upper RAM failure, bit 1 corresponds to IC17 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/UpperRamFail.jpg)
+![Upper RAM failure, bit 1 corresponds to IC16 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/UpperRamFail.jpg)
 
 ### 128K Tests
 
