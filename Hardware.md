@@ -24,8 +24,8 @@ old hat, but just some reminders:
 
 The board is very simple to use. For diagnostics work, check that:
 
-    J1 is set to pins 1 and 2 (to page in the flash on power up)
-    J2 is set to pins 1 and 2 (don't use the M1 signal)
+- J1 is set to pins 1 and 2 (to page in the flash on power up)
+- J2 is set to pins 1 and 2 (don't use the M1 signal)
 
 The reason for jumpering out the M1 signal is that if you have a machine that has a Z80 with a 
 poorly functioning M1 line, the board won't work properly. Normally, you should leave the M1 
