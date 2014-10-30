@@ -84,7 +84,7 @@ IC's corresponding to bits 0-7 are as follows:
 +---+-----------+---------+
 
 
-3.2  FURTHER TESTS
+## FURTHER TESTS
 
 If the lower RAM tests pass, then we have usable RAM in which to produce a display and store some workspace.
 The machine will then clear to a white screen where results of further tests will be displayed.
@@ -97,13 +97,13 @@ If the firmware is being used on another device, or the ROM is corrupt, then thi
 the message 'Unknown ROM' and the user will be prompted to select the type of machine being tested.
 
 
-3.3a  48K TESTS
+### 48K TESTS
 
 The upper 32K of memory is then tested using the same test routines that were used for the lower 16K. 
 Any failures for a particular test are noted, and the IC's responsible for the failure are displayed.
 
 
-3.3b  128K TESTS
+### 128K TESTS
 
 All memory banks are tested in turn by paging them in to the C000-FFFF address range, except bank 5 
 which represents the lower 16K of memory on 128K machines. Failures are noted against each bank, and
@@ -113,7 +113,7 @@ Memory paging is also tested and is flagged if a failure is detected. This is al
 a misdetection of a 48K machine as a 128K, or an issue with the HAL chip.
 
 
-3.4  INTERRUPT TESTING
+## INTERRUPT TESTING
 
 When memory testing is complete, the results are displayed and then an attempt is made to verify 
 correct interrupt generation and handling. This is indicated by a message 'Testing interrupts...' 
@@ -121,16 +121,16 @@ accompanied by a (hopefully) increasing counter, and if running on a DiagBoard t
 be flashing in a pattern that reflects the LSB of the counter.
 
 
-3.5  ROM PAGING (DiagBoard only)
+# ROM PAGING (DiagBoard only)
 
 When testing is complete, if running on a DiagBoard the machine will attempt to page in the Spectrum's
 own ROM following a brief countdown. If successful, the machine should reset to BASIC as if the 
 machine had been just powered on.
 
 
-4.  OTHER FEATURES
+# OTHER FEATURES
 
-4.1  TEST CARD
+## TEST CARD
 
 If the SPACE key is held down when the machine is powered on, following the initialisation tones a 
 colour test card will be displayed, accompanied by a repeating tone. This is intended to facilitate 
@@ -140,7 +140,7 @@ Holding down the Break key (or Caps Shift/Space) will reset to BASIC (on DiagBoa
 restart the firmware (other devices).
 
 
-4.2  SOAK TEST
+## SOAK TEST
 
 If the 'S' key is held down when the machine is powered on, the firmware enters soak test mode 
 (signified by a third high pitched tone immediately after the initialisation tones). This performs
@@ -166,7 +166,7 @@ If the ROM checksum test fails (and therefore the machine type cannot be determi
 assumes 48K hardware and continues testing as such.
 
 
-4.3  ULA TEST
+## ULA TEST
 
 If the 'U' key is held down when the machine is powered on, following the initialisation tones the
 ULA Test screen will be shown. This is a rudimentary facility to allow basic ULA functionality to
@@ -192,12 +192,12 @@ As with the test card, holding down the Break key (or Caps Shift/Space) will res
 (on DiagBoard hardware) or restart the firmware (other devices).
 
 
-5. TESTING DETAILS
+# TESTING DETAILS
 
 There are four distinct types of memory test performed on each block of memory, these are described below.
 
 
-5.1  WALK TEST
+## WALK TEST
 
 This is a very simple test - all it does is set each bit and reset each bit in memory, checking the memory 
 holds the desired value on each iteration. If the test fails here, it means the failed RAM chip simply isn't
@@ -208,7 +208,7 @@ by vertical lines 1 pixel wide running down the screen being visible)
 This test will also show up failures in logic caused by data bus lines being shorted together.
 
 
-5.2  INVERSION TEST
+## INVERSION TEST
 
 Many faulty chips can pass the first test sequence. This test looks for faults where setting or resetting 
 a bit in memory causes another bit to erroneously be set or reset. The tests consist of setting all of the 
@@ -227,7 +227,7 @@ the wrong place. This may not be visible by the screen even if it's happened in 
 of RAM that the frame buffer occupies might be working fine). 
 
 
-5.3  MARCH TEST
+## MARCH TEST
 
 This test aims to shake out simple failures caused by addressing a memory location that causes adjacent
 locations to be written erroneously. The algorithm used works as follows:
@@ -238,7 +238,7 @@ Step 3: Read 255 and write 0 with descending addressing order;
 Step 4: read 0 with descending addressing order. 
 
 
-5.4  RANDOM FILL TEST
+## RANDOM FILL TEST
 
 There are some more subtle kinds of failure that the inversion or March test won't pick up, such as 
 setting a memory bit in the faulty chip causing a bit to be set somewhere in the other half of the 
