@@ -141,6 +141,8 @@ tuning of VR1/VR2 pots on Issue 1 or 2 machines.
 Holding down the Break key (or Caps Shift/Space) will reset to BASIC (on DiagBoard hardware) or 
 restart the firmware (other devices).
 
+![Test card being displayed](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/testcard.jpg)
+
 
 ## Soak Test
 
@@ -192,6 +194,8 @@ that this functionality is operating successfully.
 
 As with the test card, holding down the Break key (or Caps Shift/Space) will reset to BASIC 
 (on DiagBoard hardware) or restart the firmware (other devices).
+
+![ULA test in progress.](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/ulatest.jpg)
 
 
 # Testing Details
