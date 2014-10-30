@@ -8,7 +8,7 @@ Original version by Dylan Smith
 and archived at http://www.comportec.de/diag/www.alioth.net/Projects/Spectrum-Diag/
 
 
-1.  INTRODUCTION
+# INTRODUCTION
 
 These diagnostics are intended to assist in the repairing of ZX Spectrum models,
 especially 48K, 128K and Grey +2 models (Black +2 and +3 models have a comprehensive
@@ -24,7 +24,7 @@ and component availability. Those with the ability to construct their own may ma
 of the schematic and layout in the 'hardware' subdirectory to do this.
 
 
-2.  HOW TO BUILD
+# HOW TO BUILD
 
 
 The test tool is structured such that it can be built using the sjasmplus assembler.
@@ -34,7 +34,7 @@ Testrom.sjasm is the project file for the assembler if modifications need to be 
 in this case some familiarity with the tools must be assumed.
 
 
-3.  HOW TO USE
+# HOW TO USE
 
 If you simply want to use the firmware as is, a ready to program version of the diagnostic 
 firmware is provided in the 'bin' directory, named 'testrom.bin'.
@@ -55,7 +55,7 @@ light briefly then go out - this confirms that the DiagBoard I/O is working corr
 The firmware will then execute some memory tests on the lower 16K of RAM which are described below.
 
 
-3.1  LOWER RAM TESTING
+## LOWER RAM TESTING
 
 As the lower RAM of a Spectrum is used for display, we cannot assume that the machine can produce
 a correct display nor rely on it for output. Therefore lower RAM testing will produce some test patterns
