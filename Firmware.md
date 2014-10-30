@@ -178,7 +178,7 @@ be verified.
 
 The values read from Port 0xFE are displayed following the 'ULA READ' message, set bits are rendered
 as white ink on black paper, reset bits as the inverse. Also, the value of the EAR bit (bit 6) is 
-additionally displayed as if it were driving loading stripes, in a 3x2 block.
+additionally displayed as if it were driving loading stripes, in a 4x3 block.
 
 Pressing keys on the keyboard influences the values of bits 0-4 as you would expect, and allow the 
 full keyboard to be verified.
