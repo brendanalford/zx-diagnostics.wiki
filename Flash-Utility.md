@@ -198,6 +198,6 @@ for example having the 48K tester in page 8, and a 128K tester in page 9.
 
 When the need to change the ROM in page 0 arises, the following procedure can be used:
 
--Erase sector 0
--Use option 'y' (Copy a 16K page to RAM) with the desired ROM image.
--Use option 'w' to program a 16K flash page.
+- Erase sector 0
+- Use option 'y' (Copy a 16K page to RAM) with the desired ROM image.
+- Use option 'w' to program a 16K flash page.
