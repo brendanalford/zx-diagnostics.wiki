@@ -1,39 +1,26 @@
 Diagnostic Board Hardware Manual
 ================================
 
-By Brendan Alford
-brendanalford@eircom.net
+By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith
 and archived at http://www.comportec.de/diag/www.alioth.net/Projects/Spectrum-Diag/
 
-1.  INTRODUCTION
+# Introduction
 
 First things first: the Spectrum just isn't hot pluggable. To avoid killing your machine 
 even harder (or killing a working machine if you're making other uses of the board), make 
 sure you do the following before plugging the board into the Spectrum. This may seem like 
 old hat, but just some reminders:
 
-* Make sure that the power really is turned off on the Spectrum. I always make sure the 9v supply 
-  is physically unplugged from the machine.
-* Ensure that all the jumper blocks on the diagnostics board are actually jumpered, otherwise 
-  inputs they control will be left floating and odd things will happen.
-* Observe anti static precautions, especially if the relative humidity is low - the risk is 
-  highest in the winter. Be especially cautious if you regularly experience static shocks! Both 
-  the Spectrum and the diagnostic board use chips with MOSFETs, whose gate oxide is easily 
-  destroyed by a shock you can't even feel. Handling the board by the edges is helpful, and 
-  avoid wearing clothing made from synthetics, because they turn you into a pretty good 
-  Whimshurst machine.
-* Double check that the chips in the diagnostic board are all connected the right way around, 
-  especially ones you may remove frequently like the flash memory. While the flash chip can 
-  survive reverse orientation, it will short the Spectrum's 7805 voltage regulator but leave 
-  the switch mode power supply working - meaning the Spectrum's 4116 RAM will have some supply 
-  rails working and others not. This sort of thing kills 4116 RAM.
-* If you've constructed the board yourself - don't forget to test the board for shorts and open 
-  circuits before using it for the first time, even if you got the board made by a PCB factory.
+- Make sure that the power really is turned off on the Spectrum. I always make sure the 9v supply is physically unplugged from the machine.
+- Ensure that all the jumper blocks on the diagnostics board are actually jumpered, otherwise inputs they control will be left floating and odd things will happen.
+- Observe anti static precautions, especially if the relative humidity is low - the risk is highest in the winter. Be especially cautious if you regularly experience static shocks! Both the Spectrum and the diagnostic board use chips with MOSFETs, whose gate oxide is easily destroyed by a shock you can't even feel. Handling the board by the edges is helpful, and avoid wearing clothing made from synthetics, because they turn you into a pretty good Whimshurst machine.
+- Double check that the chips in the diagnostic board are all connected the right way around, especially ones you may remove frequently like the flash memory. While the flash chip can survive reverse orientation, it will short the Spectrum's 7805 voltage regulator but leave the switch mode power supply working - meaning the Spectrum's 4116 RAM will have some supply rails working and others not. This sort of thing kills 4116 RAM.
+- If you've constructed the board yourself - don't forget to test the board for shorts and open circuits before using it for the first time, even if you got the board made by a PCB factory.
 
 
-2.  HOW TO USE
+# How to Use
 
 The board is very simple to use. For diagnostics work, check that:
 
@@ -51,14 +38,14 @@ If the ULA is functioning, you should see the screen showing a blue, then green 
 black paper on start up (assuming you're using the Diagnostics ROM from this site also).
 
 
-2.  HARDWARE DETAILS 
+# Hardware Details
 
 The board is commanded by two Z80 I/O ports - port 31 to change the selected flash ROM memory page 
 (and map in and out the Spectrum's ROM), and port 63 to light up the LEDs. To describe how this 
 actually works on the hardware level, we'll start from the address decoding and work inwards from there.
 
 
-2.1.  HOW THE Z80 COMMANDS THE BOARD
+## How the Z80 Commands the Board
 
 When the Z80 CPU executes an IN or OUT instruction, the following things happen. Firstly, the Z80 
 places the I/O port address on the address bus - for the instruction OUT (63), A - the lower 7 
@@ -91,11 +78,11 @@ ignore M1, so that the I/O decoding relies just on IORQ and WR being active toge
 also only the case during an OUT instruction, not an interrupt acknowledge). If you change the jumper 
 so that M1 is used, you can write a short BASIC program to test the functioning of M1:
 
-10 OUT 63, 255
-20 PAUSE 5
-30 OUT 63, 0
-40 PAUSE 5
-50 GO TO 10
+    10 OUT 63, 255
+    20 PAUSE 5
+    30 OUT 63, 0
+    40 PAUSE 5
+    50 GO TO 10
 
 If the LEDs all rapidly blink on and off in a stable and consistent manner, M1 works. However, if 
 the blinking is somewhat erratic, then M1 is faulty.
@@ -112,7 +99,7 @@ without needing any additional glue logic. This timing means the rising edge of 
 can be used to latch the value being sent by the OUT instruction that's running on the CPU.
 
 
-2.2.  MEMORY PAGING
+## Memory Paging
 
 The 74HC273 octal flip flop, U5, performs the function of being the memory page register. The board 
 can take flash ROMs from 128K to 512K, which is far larger than the address space that a Z80 can 
