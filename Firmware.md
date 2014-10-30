@@ -64,6 +64,8 @@ There will be eight of these stripes, representing bits 0 to 7 in downward order
 IC's IC6 to IC13 (which are 4116 IC's) in that order. A green stripe indicates a healthy IC, and a red one 
 that a fault was encountered. The computer will then halt.
 
+![A lower RAM failure - stripe indicates a bit 1 failure corresponding to IC7](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/LowerRamFail.jpg)
+
 If a DiagBoard is being used, then the LEDs will be lit to reflect failed memory IC's in the same pattern.
 
 NOTE: If testing a 128K machine, these tests will by default exercise page 5 of RAM. In this case, the memory 
@@ -100,6 +102,7 @@ the message 'Unknown ROM' and the user will be prompted to select the type of ma
 The upper 32K of memory is then tested using the same test routines that were used for the lower 16K. 
 Any failures for a particular test are noted, and the IC's responsible for the failure are displayed.
 
+![Upper RAM failure, bit 1 corresponds to IC17 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/UpperRamFail.jpg)
 
 ### 128K Tests
 
