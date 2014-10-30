@@ -122,7 +122,7 @@ you'll lose anything in page 1, 2 and 3 as well. (There are solutions - more on 
 To erase a sector, choose item X. Then select the sector you wish to delete. The menu looks 
 like this, and reminds you which pages are affected by the sector erase:
 
-![Flash Utility - Erase Sector](https://farm6.staticflickr.com/5612/15048804134_44c8e72b1b_o_d.jpg)
+![Flash Utility - Erase Sector](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Flash2.jpg)
 
 Enter the corresponding key, and the erase operation will start. If you erase sector 1, you'll 
 be asked if you want to keep the flash utility, since this lives in page 4 (which is about to 
