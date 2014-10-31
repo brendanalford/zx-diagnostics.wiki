@@ -46,7 +46,7 @@ again, and play the flashutilrom.tap file. The first loads at address 57344 (hex
 and the second at address 32768 (hex 0x8000). Assuming you don't witness the terror of 
 R: Tape loading error, next type:
 
-RANDOMIZE USR 57344
+    RANDOMIZE USR 57344
 
 You should now see the following:
 
