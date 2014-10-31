@@ -14,12 +14,14 @@ The Diagnostic Board, as it uses Flash memory, is capable of being programmed by
 
 # How to Build
 
-The utility is structured such that it can be built using the sjasmplus assembler.Assuming sjasmplus is on your path, all that needs to be done is to run the build.bat batch file which will build the flash utility, which will be named 'flashutil.bin', and a version designed to live in the flash memory itself, named 'flashutilrom.bin'.
+The utility is structured such that it can be built using the sjasmplus assembler. Assuming sjasmplus is on your path, all that needs to be done is to run the build.bat batch file which will build the flash utility, which will be named 'flashutil.bin', and a version designed to live in the flash memory itself, named 'flashutilrom.bin'.
+
+Alternatively, binaries and Spectrum .TAP files containing these binaries are available [here](https://github.com/brendanalford/zx-diagnostics/tree/master/FlashUtils/bin).
 
 
 # How to Use
 
-You'll need either a tape containing an audio version of flashutil.tap, flashutilrom.tap(from the FlashUtils/bin directory) and testrom.tap (from the /bin directory), or you'll need to hook up a PC to your Spectrum with a set of audio leads, and use PlayTZX to send those three files to the Spectrum.
+You'll need either a tape containing an audio version of flashutil.tap, flashutilrom.tap (from [here](https://github.com/brendanalford/zx-diagnostics/tree/master/FlashUtils/bin)) and testrom.tap (from [here](https://github.com/brendanalford/zx-diagnostics/tree/master/bin)), or you'll need to hook up a PC to your Spectrum with a set of audio leads, and use PlayTZX to send those three files to the Spectrum.
 
 Before you plug the board into the Spectrum you want to use to program, set the Spectrum/Flash jumper to SPECTRUM (pins 2 to 3). This means the Spectrum will start with its own ROM. Plug the board into the machine, and power it up. You should see the familiar (c) message (or menu on 128K machines). 
 
