@@ -11,9 +11,13 @@ and archived at http://www.comportec.de/diag/www.alioth.net/Projects/Spectrum-Di
 First things first: the Spectrum isn't hot pluggable. To avoid killing your machine even harder (or killing a working machine if you're making other uses of the board), make sure you do the following before plugging the board into the Spectrum. This may seem like old hat, but just some reminders:
 
 - Make sure that the power really is turned off on the Spectrum. The best way to to this is to make sure the 9v supply is physically unplugged from the machine.
+
 - Ensure that all the jumper blocks on the diagnostics board are actually jumpered, otherwise inputs they control will be left floating and odd things will happen.
+
 - Observe anti static precautions, especially if the relative humidity is low - the risk is highest in the winter. Be especially cautious if you regularly experience static shocks! Both the Spectrum and the diagnostic board use chips with MOSFETs, whose gate oxide is easily destroyed by a shock you can't even feel. Handling the board by the edges is helpful, and avoid wearing clothing made from synthetics, because they turn you into a pretty good Whimshurst machine.
+
 - Double check that the chips in the diagnostic board are all connected the right way around, especially ones you may remove frequently like the flash memory. While the flash chip can survive reverse orientation, it will short the Spectrum's 7805 voltage regulator but leave the switch mode power supply working - meaning the Spectrum's 4116 RAM will have some supply rails working and others not. This sort of thing kills 4116 RAM.
+
 - If you've constructed the board yourself - don't forget to test the board for shorts and open circuits before using it for the first time, even if you got the board made by a PCB factory.
 
 
