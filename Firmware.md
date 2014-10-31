@@ -237,10 +237,10 @@ of RAM that the frame buffer occupies might be working fine).
 This test aims to shake out simple failures caused by addressing a memory location that causes adjacent
 locations to be written erroneously. The algorithm used works as follows:
 
-Step 1: Write 0 in ascending addressing order;
-Step 2: Read 0 and write 255, again with ascending addressing order;
-Step 3: Read 255 and write 0 with descending addressing order;
-Step 4: read 0 with descending addressing order. 
+-Step 1: Write 0 in ascending addressing order;
+-Step 2: Read 0 and write 255, again with ascending addressing order;
+-Step 3: Read 255 and write 0 with descending addressing order;
+-Step 4: read 0 with descending addressing order. 
 
 
 ## Random Fill Test
