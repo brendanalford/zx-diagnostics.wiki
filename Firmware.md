@@ -191,6 +191,10 @@ stripes. This can be used to verify speaker output (a little redundant perhaps)
 Holding down the 3 key will output all possible colours as a rainbow border pattern, and to verify
 that this functionality is operating successfully.
 
+An interrupt counter is displayed to allow verification of interrupt functionality and frequency. If the firmware detects missed interrupts, then the counter will be replaced by 'FAIL'. 
+
+When holding down keys 1,2 or 3, interrupts are disabled and the counter is replaced by '----' until the key is released.
+
 As with the test card, holding down the Break key (or Caps Shift/Space) will reset to BASIC 
 (on DiagBoard hardware) or restart the firmware (other devices).
 
