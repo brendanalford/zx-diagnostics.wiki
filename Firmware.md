@@ -191,7 +191,7 @@ stripes. This can be used to verify speaker output (a little redundant perhaps)
 Holding down the 3 key will output all possible colours as a rainbow border pattern, and to verify
 that this functionality is operating successfully.
 
-An interrupt counter is displayed to allow verification of interrupt functionality and frequency. If the firmware detects missed interrupts, then the counter will be replaced by 'FAIL'. 
+An interrupt counter is displayed to allow verification of interrupt functionality and frequency. If the firmware detects missed interrupts or too many interrupts, then the word 'FAIL' will be displayed to the left of the counter.
 
 When holding down keys 1,2 or 3, interrupts are disabled and the counter is replaced by '----' until the key is released.
 
