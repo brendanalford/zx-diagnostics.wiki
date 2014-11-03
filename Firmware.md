@@ -176,9 +176,7 @@ ULA Test screen will be shown. This is a rudimentary facility to allow basic ULA
 be verified.
 
 The values read from Port 0xFE are displayed following the 'ULA READ' message, set bits are rendered
-as white ink on black paper, reset bits as the inverse. Also, the value of the EAR bit (bit 6) is 
-additionally displayed as if it were driving loading stripes, in a 4x3 block.
-
+as white ink on black paper, reset bits as the inverse. 
 Pressing keys on the keyboard influences the values of bits 0-4 as you would expect, and allow the 
 full keyboard to be verified.
 
@@ -191,7 +189,9 @@ stripes. This can be used to verify speaker output (a little redundant perhaps)
 Holding down the 3 key will output all possible colours as a rainbow border pattern, and to verify
 that this functionality is operating successfully.
 
-An interrupt counter is displayed to allow verification of interrupt functionality and frequency. If the firmware detects missed interrupts or too many interrupts, then the word 'FAIL' will be displayed to the left of the counter.
+An interrupt counter is displayed along with its real-time equivalent to allow verification of interrupt functionality and frequency. 
+
+If the firmware detects missed interrupts or too many interrupts, then the word 'FAIL' will be displayed to the left of the counter.
 
 When holding down keys 1,2 or 3, interrupts are disabled and the counter is replaced by '----' until the key is released.
 
