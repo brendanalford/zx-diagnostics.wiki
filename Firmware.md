@@ -175,7 +175,7 @@ If the 'U' key is held down when the machine is powered on, following the initia
 ULA Test screen will be shown. This is a rudimentary facility to allow basic ULA functionality to
 be verified.
 
-The values read from Port 0xFE are displayed following the 'ULA READ' message, set bits are rendered
+The values read from Port 0xFE are displayed following the 'ULA Read' message, set bits are rendered
 as white ink on black paper, reset bits as the inverse. 
 Pressing keys on the keyboard influences the values of bits 0-4 as you would expect, and allow the 
 full keyboard to be verified.
