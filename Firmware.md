@@ -30,6 +30,8 @@ batch file which will build the diagnostic firmware, which will be named 'testro
 Testrom.sjasm is the project file for the assembler if modifications need to be made, 
 in this case some familiarity with the tools must be assumed.
 
+Alternately, binary and Spectrum .TAP file versions of the firmware can be obtained from [here](https://github.com/brendanalford/zx-diagnostics/tree/master/bin).
+
 
 # How to Use
 
