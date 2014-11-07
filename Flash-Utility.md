@@ -31,7 +31,7 @@ Next, enter:
 
     CLEAR 32767 
 
-- to confine BASIC to lower memory so that what you load next won't get overwritten. Then type:
+...to confine BASIC to lower memory so that what you load next won't get overwritten. Then type:
 
     LOAD "" CODE
 
