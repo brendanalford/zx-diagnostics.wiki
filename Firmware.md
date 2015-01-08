@@ -113,8 +113,7 @@ which represents the lower 16K of memory on 128K machines. Failures are noted ag
 again the IC's responsible for failure are displayed when testing is concluded.
 
 Memory paging is also tested and is flagged if a failure is detected. This is almost always due to
-a misdetection of a 48K machine as a 128K, or an issue with the HAL chip.
-
+a misdetection of a 48K machine as a 128K, or an issue with the PAL/HAL/ULA IC's, depending on model.
 
 ## Interrupt Testing
 
