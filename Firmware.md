@@ -73,16 +73,16 @@ NOTE: If testing a 128K machine, these tests will by default exercise page 5 of 
 IC's corresponding to bits 0-7 are as follows:
 
 
-| Bit | IC (128K) | IC (+2)|
-|:---:|:---------:|:------:|
-| 0  | IC6       | IC32    |
-| 1  | IC7       | IC31    |
-| 2  | IC8       | IC30    |
-| 3  | IC9       | IC29    |
-| 4  | IC10      | IC28    |
-| 5  | IC11      | IC27    |
-| 6  | IC12      | IC26    |
-| 7  | IC13      | IC25    |
+| Bit | IC (128K) | IC (+2)| IC (+2A/+3) |
+|:---:|:---------:|:------:|:-----------:|
+| 0  | IC6       | IC32    | IC3         |
+| 1  | IC7       | IC31    | IC3         |
+| 2  | IC8       | IC30    | IC3         |
+| 3  | IC9       | IC29    | IC3         |
+| 4  | IC10      | IC28    | IC4         |
+| 5  | IC11      | IC27    | IC4         |
+| 6  | IC12      | IC26    | IC4         |
+| 7  | IC13      | IC25    | IC4         |
 
 
 ## Further tests
