@@ -8,9 +8,8 @@ Original version by Dylan Smith.
 
 # Introduction 
 
-These diagnostics are intended to assist in the repairing of ZX Spectrum models,
-especially 48K, 128K and Grey +2 models (Black +2 and +3 models have a comprehensive
-built-in diagnostic).
+These diagnostics are intended to assist in the repairing of the range of ZX Spectrum computers, 
+from the 16K right through to the +2A and +3 models.
 
 They are designed for use with Dylan Smith's diagnostic board (described in the link above)
 but can be utilised with any device that can replace the Spectrum's built in ROM with this 
