@@ -92,11 +92,12 @@ The machine will then clear to a white screen where results of further tests wil
 
 If running on a DiagBoard, the firmware will try to identify the ROM on the computer by checksumming the
 content. If this is successful, the firmware confirms the checksum and type on the screen, then proceeds
-with testing appropriate to that machine.
+with testing appropriate to that machine. 
 
 If the firmware is being used on another device, or the ROM is corrupt, then this test will fail with 
 the message 'Unknown ROM' and the user will be prompted to select the type of machine being tested.
 
+**Note:** This autodetection currently does not work on +2A/+3 machines due to the extra /ROMCS line not being handled by the DiagBoard hardware - one will need to choose the +2A/+3 test option manually.
 
 ### 48K Tests
 
