@@ -140,6 +140,8 @@ tuning of VR1/VR2 pots on Issue 1 or 2 machines.
 Holding down the Break key (or Caps Shift/Space) will reset to BASIC (on DiagBoard hardware) or 
 restart the firmware (other devices).
 
+Holding down the 'A' key will switch tone generation to the AY chip if present, otherwise silence will be heard. All three channels are exercised by this test.
+
 ![Test card being displayed](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/testcard.jpg)
 
 
