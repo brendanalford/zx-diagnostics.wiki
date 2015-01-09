@@ -96,7 +96,7 @@ with testing appropriate to that machine.
 If the firmware is being used on another device, or the ROM is corrupt, then this test will fail with 
 the message 'Unknown ROM' and the user will be prompted to select the type of machine being tested.
 
-**Note:** This autodetection currently does not work on +2A/+3 machines due to the extra /ROMCS line not being handled by the DiagBoard hardware - one will need to choose the +2A/+3 test option manually.
+**Note:** This autodetection currently does not work on +2A/+3 machines due to the /ROMOE1 and /ROMOE2 lines on these machines not being handled by the DiagBoard hardware - one will need to choose the +2A/+3 test option manually.
 
 ### 48K Tests
 
