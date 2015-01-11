@@ -161,6 +161,8 @@ interrupt count test.
 Following each successful test iteration, a message 'Soak test iteration complete' is displayed and
 the firmware commences the next test iteration after a short delay.
 
+![A successful soak test iteration](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SoakTest.jpg)
+
 If a lower RAM failure is detected, soak test mode is indicated by a narrow yellow border 
 stripe at the bottom of the screen.
 
