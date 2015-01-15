@@ -68,9 +68,8 @@ that a fault was encountered. The computer will then halt.
 
 If a DiagBoard is being used, then the LEDs will be lit to reflect failed memory IC's in the same pattern.
 
-NOTE: If testing a 128K machine, these tests will by default exercise page 5 of RAM. In this case, the memory 
+**NOTE 1:** If testing a 128K machine, these tests will by default exercise page 5 of RAM. In this case, the memory 
 IC's corresponding to bits 0-7 are as follows:
-
 
 | Bit | IC (128K) | IC (+2)| IC (+2A/+3) |
 |:---:|:---------:|:------:|:-----------:|
@@ -83,6 +82,7 @@ IC's corresponding to bits 0-7 are as follows:
 | 6  | IC12      | IC26    | IC4         |
 | 7  | IC13      | IC25    | IC4         |
 
+**NOTE 2:** If testing an Issue 1 Spectrum, the lower RAM IC's do not have IC designations on the PCB. The layout is as follows, left to right: 7-6-5-4-3-0-2-1. 
 
 ## Further tests
 
