@@ -105,6 +105,11 @@ Any failures for a particular test are noted, and the IC's responsible for the f
 
 ![Upper RAM failure, bit 1 corresponds to IC16 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/UpperRamFail.jpg)
 
+**Note:** If testing an Issue 1 with Sinclair 32K daughterboard, this board again has no IC designations. The diagnostics will identify IC15-IC22 as being faulty, representing bits 0-7 in the same order. These bits map to the physical IC's on the daughterboard as marked below:
+
+![Picture of official Sinclair 32K daughterboard for Issue 1 machines](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Issue1Ram.jpg)
+
+
 ### 128K Tests
 
 All memory banks are tested in turn by paging them in to the C000-FFFF address range, except bank 5 
