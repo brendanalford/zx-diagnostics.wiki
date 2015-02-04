@@ -198,6 +198,8 @@ stripes. This can be used to verify speaker output (a little redundant perhaps)
 Holding down the 3 key will output all possible colours as a rainbow border pattern, and to verify
 that this functionality is operating successfully.
 
+Holding down the 4 key will, on 128K machines, test the shadow screen switching functionality by overlaying the screen with green bars on the screen and in the border. A problem with screen switching would result in the entire screen becoming green, or stripes in the border only (which is what 48K users will see if selecting this test).
+ 
 An interrupt counter is displayed along with its real-time equivalent to allow verification of interrupt functionality and frequency. 
 
 If the firmware detects missed interrupts or too many interrupts, then the word 'FAIL' will be displayed to the left of the counter.
