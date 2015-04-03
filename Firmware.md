@@ -93,8 +93,9 @@ If running on a DiagBoard, the firmware will try to identify the ROM on the comp
 content. If this is successful, the firmware confirms the checksum and type on the screen, then proceeds
 with testing appropriate to that machine. 
 
-If the firmware is being used on another device, or the ROM is corrupt, then this test will fail with 
-the message 'Unknown ROM' and the user will be prompted to select the type of machine being tested.
+If the ROM is corrupt, then this test will fail with the message 'Unknown ROM' and the user will be prompted to select the type of machine being tested.
+
+If another device apart from a DiagBoard is being used, the message 'DiagBoard not found' will be displayed and the user will be prompted to select the machine type.
 
 **Note:** This autodetection currently does not work on +2A/+3 machines due to the /ROMOE1 and /ROMOE2 lines on these machines not being handled by the DiagBoard hardware - one will need to choose the +2A/+3 test option manually.
 
