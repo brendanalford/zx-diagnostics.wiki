@@ -93,7 +93,7 @@ If running on a DiagBoard, the firmware will try to identify the ROM on the comp
 content. If this is successful, the firmware confirms the checksum and type on the screen, then proceeds
 with testing appropriate to that machine. 
 
-If the ROM is corrupt, then this test will fail with the message 'Unknown ROM' and the user will be prompted to select the type of machine being tested.
+If the ROM is corrupt or missing, then this test will fail with the message 'Unknown ROM' and the user will be prompted to select the type of machine being tested.
 
 If another device apart from a DiagBoard is being used, the message 'DiagBoard not found' will be displayed and the user will be prompted to select the machine type.
 
