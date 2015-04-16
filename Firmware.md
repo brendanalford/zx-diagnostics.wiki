@@ -93,7 +93,7 @@ If running on a DiagBoard, the firmware will try to identify the ROM on the comp
 content. If this is successful, the firmware confirms the checksum and type on the screen, then proceeds
 with testing appropriate to that machine. 
 
-If the ROM is corrupt or missing, then this test will fail with the message 'Unknown ROM' and the user will be prompted to select the type of machine being tested.
+If the ROM is corrupt or missing, then this test will fail with the message 'Unknown or corrupt ROM' and the user will be prompted to select the type of machine being tested.
 
 If another device apart from a DiagBoard is being used, the message 'DiagBoard not found' will be displayed and the user will be prompted to select the machine type.
 
@@ -103,6 +103,8 @@ If another device apart from a DiagBoard is being used, the message 'DiagBoard n
 
 The upper 32K of memory is then tested using the same test routines that were used for the lower 16K. 
 Any failures for a particular test are noted, and the IC's responsible for the failure are displayed.
+
+If the machine has been identified via the ROM check as a clone, then the failing bit positions are displayed instead.
 
 ![Upper RAM failure, bit 1 corresponds to IC16 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/UpperRamFail.jpg)
 
