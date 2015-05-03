@@ -15,6 +15,8 @@ They are designed for use with Dylan Smith's diagnostic board (described in the 
 but can be utilised with any device that can replace the Spectrum's built in ROM with this 
 image.
 
+The [Retroleum SMART card](http://www.retroleum.co.uk/smart-card-for-zx-spectrum/) is also supported from v0.30 onwards. If using such a device, install it in Slot B, replacing the preloaded diagnostic firmware. See the device's user manual for full details.
+
 The Diagnostic Board hardware's original layout and gerber files are available at the above
 (archived) link, however these are in the process of being updated for a more modern layout
 and component availability. Those with the ability to construct their own may make use 
