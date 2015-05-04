@@ -91,15 +91,13 @@ IC's corresponding to bits 0-7 are as follows:
 If the lower RAM tests pass, then we have usable RAM in which to produce a display and store some workspace.
 The machine will then clear to a white screen where results of further tests will be displayed.
 
-If running on a DiagBoard, the firmware will try to identify the ROM on the computer by checksumming the
-content. If this is successful, the firmware confirms the checksum and type on the screen, then proceeds
-with testing appropriate to that machine. 
+If running on a DiagBoard or Retroleum SMART card, the firmware will try to identify the ROM on the computer by checksumming the content. If this is successful, the firmware confirms the checksum and type on the screen, then proceeds with testing appropriate to that machine. 
 
 If the ROM is corrupt or missing, then this test will fail with the message 'Unknown or corrupt ROM' and the user will be prompted to select the type of machine being tested.
 
-If another device apart from a DiagBoard is being used, the message 'DiagBoard not found' will be displayed and the user will be prompted to select the machine type.
+If another device apart from a DiagBoard or SMART Card is being used, the message 'DiagBoard not found' will be displayed and the user will be prompted to select the machine type.
 
-**Note:** This autodetection currently does not work on +2A/+3 machines due to the /ROMOE1 and /ROMOE2 lines on these machines not being handled by the DiagBoard hardware - one will need to choose the +2A/+3 test option manually.
+**Note:** This autodetection currently does not work on +2A/+3 machines due to the /ROMOE1 and /ROMOE2 lines on these machines not being handled by the DiagBoard hardware - one will need to choose the +2A/+3 test option manually. This is not an issue when using the SMART card.
 
 ### 48K Tests
 
@@ -132,10 +130,9 @@ accompanied by a (hopefully) increasing counter, and if running on a DiagBoard t
 be flashing in a pattern that reflects the LSB of the counter.
 
 
-# ROM Paging (DiagBoard only)
+# ROM Paging (DiagBoard/SMART Card only)
 
-When testing is complete, if running on a DiagBoard the machine will attempt to page in the Spectrum's
-own ROM following a brief countdown. If successful, the machine should reset to BASIC as if the 
+When testing is complete, if running on a DiagBoard or SMART Card the machine will attempt to page in the Spectrum's own ROM following a brief countdown. If successful, the machine should reset to BASIC as if the 
 machine had been just powered on.
 
 
@@ -147,7 +144,7 @@ If the SPACE key is held down when the machine is powered on, following the init
 colour test card will be displayed, accompanied by a repeating tone. This is intended to facilitate 
 tuning of VR1/VR2 pots on Issue 1 or 2 machines.
 
-Holding down the Break key (or Caps Shift/Space) will reset to BASIC (on DiagBoard hardware) or 
+Holding down the Break key (or Caps Shift/Space) will reset to BASIC (on DiagBoard/SMART hardware) or 
 restart the firmware (other devices).
 
 Holding down the 'A' key will switch tone generation to the AY chip if present, otherwise silence will be heard. All three channels are exercised by this test (which is based on [BLITS](http://en.wikipedia.org/wiki/Black_%26_Lane%27s_Ident_Tones_for_Surround)).
@@ -212,7 +209,7 @@ If the firmware detects missed interrupts or too many interrupts, then the word 
 When holding down keys 1,2 or 3, interrupts are disabled and the counter is replaced by '----' until the key is released.
 
 As with the test card, holding down the Break key (or Caps Shift/Space) will reset to BASIC 
-(on DiagBoard hardware) or restart the firmware (other devices).
+(on DiagBoard/SMART hardware) or restart the firmware (other devices).
 
 ![ULA test in progress.](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/ulatest.jpg)
 
