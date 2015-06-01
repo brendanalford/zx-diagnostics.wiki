@@ -95,7 +95,7 @@ If running on a DiagBoard or Retroleum SMART card, the firmware will try to iden
 
 If the ROM is corrupt or missing, then this test will fail with the message 'Unknown or corrupt ROM' and the user will be prompted to select the type of machine being tested.
 
-If another device apart from a DiagBoard or SMART Card is being used, the message 'DiagBoard not found' will be displayed and the user will be prompted to select the machine type.
+If another device apart from a DiagBoard or SMART Card is being used, the message 'Diagboard or SMART card not found' will be displayed and the user will be prompted to select the machine type.
 
 **Note:** This autodetection currently does not work on +2A/+3 machines due to the /ROMOE1 and /ROMOE2 lines on these machines not being handled by the DiagBoard hardware - one will need to choose the +2A/+3 test option manually. This is not an issue when using the SMART card.
 
@@ -106,11 +106,14 @@ Any failures for a particular test are noted, and the IC's responsible for the f
 
 If the machine has been identified via the ROM check as a clone, then the failing bit positions are displayed instead.
 
+If all 8 upper RAM IC's are found to be faulty, the machine is either a 16K model or has a problem with the upper RAM multiplexer IC's. Information to this effect will be displayed if this occurs.
+
 ![Upper RAM failure, bit 1 corresponds to IC16 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/UpperRamFail.jpg)
 
 **Note:** If testing an Issue 1 with Sinclair 32K daughterboard, this board again has no IC designations. The diagnostics will identify IC15-IC22 as being faulty, representing bits 0-7 in the same order. These bits map to the physical IC's on the daughterboard as marked below:
 
 ![Picture of official Sinclair 32K daughterboard for Issue 1 machines](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Issue1Ram.jpg)
+
 
 
 ### 128K Tests
@@ -202,11 +205,9 @@ that this functionality is operating successfully.
 
 Holding down the 4 key will, on 128K machines, test the shadow screen switching functionality by overlaying the screen with green bars on the screen and in the border. A problem with screen switching would result in the entire screen becoming green, or stripes in the border only (which is what 48K users will see if selecting this test).
  
-An interrupt counter is displayed along with its real-time equivalent to allow verification of interrupt functionality and frequency. 
+A moving multicolour stripe is displayed to allow verification of interrupt functionality and frequency. If the firmware detects missed interrupts or too many interrupts, then the words 'FAIL FAIL FAIL' will be displayed in the middle of the line that the stripe occupies.
 
-If the firmware detects missed interrupts or too many interrupts, then the word 'FAIL' will be displayed to the left of the counter.
-
-When holding down keys 1,2 or 3, interrupts are disabled and the counter is replaced by '----' until the key is released.
+When holding down keys 1,2 or 3, interrupts are disabled and the multicolour stripe will be paused until the key is released.
 
 As with the test card, holding down the Break key (or Caps Shift/Space) will reset to BASIC 
 (on DiagBoard/SMART hardware) or restart the firmware (other devices).
