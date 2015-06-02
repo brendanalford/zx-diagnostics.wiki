@@ -40,7 +40,7 @@ Play the flashutil.tap file. Then type LOAD "" CODE again, and play the flashuti
 
 You should now see the following:
 
-![Flash Utility Main Menu](https://farm4.staticflickr.com/3954/15483972810_96ca5cee48_o_d.jpg)
+![Flash Utility Main Menu](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Flash1.jpg)
 
 Now press W. A new menu will appear, with a listing of 16K pages. The flash utility is designed
 to live in page 4, so press 4. Now the flash utility is in ROM...
