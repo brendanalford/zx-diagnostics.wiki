@@ -94,7 +94,9 @@ again the IC's responsible for failure are displayed when testing is concluded.
 Memory paging is also tested and is flagged if a failure is detected. This is almost always due to
 a misdetection of a 48K machine as a 128K, or an issue with the PAL/HAL/ULA IC's, depending on model.
 
-When testing is complete, the program will then display the results of the tests then will halt. Returnin to BASIC is not possible as the BASIC system variables will have been overwritten by the various test patterns - bear this in mind before arbitrarily loading the test program while in the middle of other work!
+When testing is complete, the program will then display the results of the tests then will halt. 
+
+Returning to BASIC is not possible as the BASIC system variables will have been overwritten by the various test patterns - bear this in mind before arbitrarily loading the test program while in the middle of other work!
 
 
 # Other Features
