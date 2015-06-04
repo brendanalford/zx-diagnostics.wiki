@@ -108,7 +108,6 @@ As stated earlier, when the lower RAM tests pass the user is prompted as to whet
 Soak test mode is indicated by a message 'Soak test running, iteration xxxxx'. This may be used as a guide to how long soak testing has been running for.
 
 All tests are executed identically and in the same order as in normal test mode.
-interrupt count test.
 
 Following each successful test iteration, the test program commences the next test iteration after a short delay.
 
