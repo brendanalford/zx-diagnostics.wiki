@@ -84,7 +84,9 @@ IC's corresponding to bits 0-7 are as follows:
 | 6  | IC12      | IC26    | IC4         |
 | 7  | IC13      | IC25    | IC4         |
 
-**NOTE 2:** If testing an Issue 1 Spectrum, the lower RAM IC's do not have IC designations on the PCB, nor are they in the same layout as in later issues. The layout is as follows, left to right: 7-6-5-4-3-0-2-1. 
+**NOTE 2:** If testing an Issue 1 Spectrum, the lower RAM IC's do not have IC designations on the PCB, nor are they in the same layout as in later issues. The layout is as follows:
+
+![Picture of Issue 1 lower RAM location](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Issue1LowerRam.jpg)
 
 ## Further tests
 
