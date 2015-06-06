@@ -77,7 +77,7 @@ If the machine has been identified via the ROM check as a clone, then the failin
 
 If all 8 upper RAM IC's are found to be faulty, the machine is either a 16K model or has a problem with the upper RAM multiplexer IC's. Information to this effect will be displayed if this occurs.
 
-![Upper RAM failure, bit 1 corresponds to IC16 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/UpperRamFail.jpg)
+![Upper RAM failure, bit 4 corresponds to IC19 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/UpperRamFailTape.jpg)
 
 **Note:** If testing an Issue 1 with Sinclair 32K daughterboard, this board again has no IC designations. The diagnostics will identify IC15-IC22 as being faulty, representing bits 0-7 in the same order. These bits map to the physical IC's on the daughterboard as marked below:
 
@@ -111,7 +111,7 @@ All tests are executed identically and in the same order as in normal test mode.
 
 Following each successful test iteration, the test program commences the next test iteration after a short delay.
 
-![A successful soak test iteration](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SoakTest.jpg)
+![A successful soak test iteration](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SoakTestTape.jpg)
 
 A failure detected during soak testing will halt testing (except where no upper memory is found 
 working; this will be the case if testing a 16K Spectrum).
