@@ -34,13 +34,13 @@ batch file which will build the diagnostic firmware, which will be named 'testro
 Testrom.sjasm is the project file for the assembler if modifications need to be made,
 in this case some familiarity with the tools must be assumed.
 
-Alternatively, binary and Spectrum .TAP file versions of the firmware can be obtained from [here](https://github.com/brendanalford/zx-diagnostics/tree/master/bin).
+Alternatively, binary and Spectrum .TAP file versions of the firmware can be obtained from the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.32/Release-v0.32.zip), as testrom.bin and testrom.tap.
 
 
 # How to Use
 
 If you simply want to use the firmware as is, a ready to program version of the diagnostic
-firmware is provided in the 'bin' directory, named 'testrom.bin'.
+firmware is provided in the release package, named 'testrom.bin'.
 
 Since there are many different hardware devices capable of providing the ability to replace
 the Spectrum's ROM image with the diagnostic firmware, that process will not be outlined and is
