@@ -173,6 +173,8 @@ If the 'S' key is held down when the machine is powered on, the firmware enters 
 (signified by a third high pitched tone immediately after the initialisation tones). This performs
 repeated memory testing, looping back to the start after each successful test.
 
+The soak test can also be launched by holding down the FIRE button of a joystick attached to either a Kempston compatible interface, or an Interface 2 (Port 1) compatible interface.
+
 When testing upper RAM (48K) or 128K memory, soak test mode is indicated as a counter at the bottom
 of the screen of the form 'Soak test: iteration xxxxx'. This may be used as a guide to how long soak
 testing has been running for.
