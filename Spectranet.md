@@ -145,8 +145,6 @@ All tests are executed identically and in the same order as in normal test mode.
 
 Following each successful test iteration, the test program commences the next test iteration after a short delay.
 
-![A successful soak test iteration](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SoakTestTape.jpg)
-
 A failure detected during soak testing will halt testing (except where no upper memory is found
 working; this will be the case if testing a 16K Spectrum).
 
