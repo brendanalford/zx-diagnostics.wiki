@@ -74,8 +74,9 @@ Next, LOAD "" CODE again, and play the testrom.tap file. Invoke the flash utilit
 
 You can now put any ROM image you like in any of the pages. This can be alternative BASIC ROMs, or Interface 2 game ROMs, or other testing ROMs such as the Spectrum 128K memory tester. You need to load them at address 32768. Once a new ROM is loaded, all you need to do to invoke it is to OUT 31,36 - then just press the key corresponding to the page that it is in.
 
-As it stands, the flash utility is extremely simple, and doesn't record what you put where, so just keep a note of it. Next some common tasks you may want to do are listed. Most of these are accessed from the Other Options menu by pressing ENTER from the main menu.
+As it stands, the flash utility is extremely simple, and doesn't record what you put where, so just keep a note of it. Next some common tasks you may want to do are listed. Most of these are accessed from the Other Options menu by pressing ENTER from the main menu:
 
+![Flash Utility Other Options Menu](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/FlashOtherOptions.jpg)
 
 ## Erasing Sectors
 
