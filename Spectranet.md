@@ -52,6 +52,9 @@ For each module, follow these steps:
 - Enter the module's location number (e.g. 09, 0A)
 - When the 'Listening on x.x.x.x port 2000' message appears, enter either of the following on your PC:
 
+
+	%tapein "installer.tap": LOAD ""
+
     ethup x.x.x.x testmodule1.module (for module 1)
   
   or -
