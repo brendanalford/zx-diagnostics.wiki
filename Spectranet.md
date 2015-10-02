@@ -11,7 +11,7 @@ Original version by Dylan Smith.
 
 These tests are based on the [ROM based diagnostics](https://github.com/brendanalford/zx-diagnostics/wiki/Firmware) and have been specially built to work as loadable ROM modules on a Spectranet device. The test output can either be viewed locally on the host computer's video output (as with the ROM based tests), or a connection can be made to the host computer via Telnet session, where the test output can be viewed remotely.
 
-They are provided in .TAP file format to be loaded directly via an app like TapDancer, Speccy Tape, Tapir etc., or to be loaded via a mounted filesystem using the Spectranet itself. The TAP image can be found [here](https://github.com/brendanalford/zx-diagnostics/tree/master/TestTape/bin).
+They are provided in .TAP file format to be loaded directly via an app like TapDancer, Speccy Tape, Tapir etc., or to be loaded via a mounted filesystem using the Spectranet itself. The TAP image can be found within the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.32/Release-v0.32.zip), in the Spectranet folder.
 
 # How to Build
 
@@ -42,7 +42,7 @@ Having confirmed the installation, the border will briefly turn red (to signify 
 
 The other means of installing is to use the Spectranet's ROM manager to install the two ROM modules. This is a slightly more involved process so should be considered for expert users only.
 
-Download the ethup.exe tool and prepare a directory containing the tool and the two installable modules - testmodule1.module and testmodule2.module.
+Download the ethup.exe tool and prepare a directory containing the tool and the two installable modules - testmodule1.module and testmodule2.module. These are contained within the 'Spectranet' folder in the release package.
 
 For each module, follow these steps:
 
