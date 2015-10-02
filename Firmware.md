@@ -5,30 +5,33 @@ By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith.
 
+(Please note - this documentation is in the progress of being updated for the forthcoming v0.32 release.)
 
-# Introduction 
+# Introduction
 
-These diagnostics are intended to assist in the repairing of the range of ZX Spectrum computers, 
+These diagnostics are intended to assist in the repairing of the range of ZX Spectrum computers,
 from the 16K right through to the +2A and +3 models.
 
 They are designed for use with Dylan Smith's diagnostic board (described in the link above)
-but can be utilised with any device that can replace the Spectrum's built in ROM with this 
+but can be utilised with any device that can replace the Spectrum's built in ROM with this
 image.
 
 The [Retroleum SMART card](http://www.retroleum.co.uk/smart-card-for-zx-spectrum/) is also supported from v0.30 onwards. If using such a device, install it in Slot B, replacing the preloaded diagnostic firmware. See the device's user manual for full details.
 
+The ZXC3/ZXC4 cartridges are supported from v0.32 onwards. If testing a machine that will not boot, ensure that the testrom.bin image is the only ROM image on the cartridge, such that it will automatically start upon power on without invoking the ROM selection menu. XXX Link to Paul Farrow's website
+
 The Diagnostic Board hardware's original layout and gerber files are available at the above
 (archived) link, however these are in the process of being updated for a more modern layout
-and component availability. Those with the ability to construct their own may make use 
+and component availability. Those with the ability to construct their own may make use
 of the schematic and layout in the 'hardware' subdirectory to do this.
 
 
 # How to Build
 
 The test tool is structured such that it can be built using the sjasmplus assembler.
-Assuming sjasmplus is on your path, all that needs to be done is to run the build.bat 
+Assuming sjasmplus is on your path, all that needs to be done is to run the build.bat
 batch file which will build the diagnostic firmware, which will be named 'testrom.bin'.
-Testrom.sjasm is the project file for the assembler if modifications need to be made, 
+Testrom.sjasm is the project file for the assembler if modifications need to be made,
 in this case some familiarity with the tools must be assumed.
 
 Alternatively, binary and Spectrum .TAP file versions of the firmware can be obtained from [here](https://github.com/brendanalford/zx-diagnostics/tree/master/bin).
@@ -36,12 +39,12 @@ Alternatively, binary and Spectrum .TAP file versions of the firmware can be obt
 
 # How to Use
 
-If you simply want to use the firmware as is, a ready to program version of the diagnostic 
+If you simply want to use the firmware as is, a ready to program version of the diagnostic
 firmware is provided in the 'bin' directory, named 'testrom.bin'.
 
 Since there are many different hardware devices capable of providing the ability to replace
-the Spectrum's ROM image with the diagnostic firmware, that process will not be outlined and is 
-left as an exercise for the reader. To be fair, if you own any of these devices and are 
+the Spectrum's ROM image with the diagnostic firmware, that process will not be outlined and is
+left as an exercise for the reader. To be fair, if you own any of these devices and are
 attempting a Spectrum repair, it's assumed you know what you are doing :)
 
 Plug in the device containing the diagnostic firmware and power on the machine.
@@ -49,7 +52,7 @@ Plug in the device containing the diagnostic firmware and power on the machine.
 You should hear two distinct tones (and see a blue, then green border if the display is active) -
 this confirms that the machine is running, at least the CPU and ULA are working and that there
 are no issues with the address or data buses on the machine under test that prevent code execution.
-If running with a Diagnostic Board (henceforth referred to as a DiagBoard), the eight LED's will 
+If running with a Diagnostic Board (henceforth referred to as a DiagBoard), the eight LED's will
 light briefly then go out - this confirms that the DiagBoard I/O is working correctly.
 
 The firmware will then execute some memory tests on the lower 16K of RAM which are described below.
@@ -63,14 +66,18 @@ on the display that exercise the RAM in various ways, and if a failure is found,
 by way of a series of stripes in the border.
 
 There will be eight of these stripes, representing bits 0 to 7 in downward order. These correspond to memory
-IC's IC6 to IC13 (which are 4116 IC's) in that order. A green stripe indicates a healthy IC, and a red one 
-that a fault was encountered. The computer will then halt.
+IC's IC6 to IC13 (which are 4116 IC's) in that order. A green stripe indicates a healthy IC, and a red one
+that a fault was encountered.
+
+In the screen area, the firmware will attempt to display a message 'RAM FAIL' along with the failing bit positions. Depending on the overall health of the lower RAM in the system, this display may be quite clear or barely legible, but should be visible to some extent on machines in which there is at least one working lower RAM IC.
+
+The computer will then halt.
 
 ![A lower RAM failure - stripe indicates a bit 1 failure corresponding to IC7](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/LowerRamFail.jpg)
 
 If a DiagBoard is being used, then the LEDs will be lit to reflect failed memory IC's in the same pattern.
 
-**NOTE 1:** If testing a 128K machine, these tests will by default exercise page 5 of RAM. In this case, the memory 
+**NOTE 1:** If testing a 128K machine, these tests will by default exercise page 5 of RAM. In this case, the memory
 IC's corresponding to bits 0-7 are as follows:
 
 | Bit | IC (128K) | IC (+2)| IC (+2A/+3) |
@@ -93,17 +100,20 @@ IC's corresponding to bits 0-7 are as follows:
 If the lower RAM tests pass, then we have usable RAM in which to produce a display and store some workspace.
 The machine will then clear to a white screen where results of further tests will be displayed.
 
-If running on a DiagBoard or Retroleum SMART card, the firmware will try to identify the ROM on the computer by checksumming the content. If this is successful, the firmware confirms the checksum and type on the screen, then proceeds with testing appropriate to that machine. 
+If running on a DiagBoard, SMART card or ZXC3/ZXC4 cartridge, the firmware will try to identify the ROM on the computer by checksumming the content. If this is successful, the firmware confirms the checksum and type on the screen, then proceeds with testing appropriate to that machine.
 
 If the ROM is corrupt or missing, then this test will fail with the message 'Unknown or corrupt ROM' and the user will be prompted to select the type of machine being tested.
 
-If another device apart from a DiagBoard or SMART Card is being used, the message 'Diagboard or SMART card not found' will be displayed and the user will be prompted to select the machine type.
+If another non-supported ROM device is being used, or the system ROM has been replaced by an EEPROM containing the diagnostic image, the message 'Diagboard or SMART card not found' will be displayed and the user will be prompted to select the machine type.
 
 **Note:** This autodetection currently does not work on +2A/+3 machines due to the /ROMOE1 and /ROMOE2 lines on these machines not being handled by the DiagBoard hardware - one will need to choose the +2A/+3 test option manually. This is not an issue when using the SMART card.
 
+On 128 machines, if the first ROM checksum passes but subsequent checksums do not match, then this will be indicated along with the IC designation to check.
+
+
 ### 48K Tests
 
-The upper 32K of memory is then tested using the same test routines that were used for the lower 16K. 
+The upper 32K of memory is then tested using the same test routines that were used for the lower 16K.
 Any failures for a particular test are noted, and the IC's responsible for the failure are displayed.
 
 If the machine has been identified via the ROM check as a clone, then the failing bit positions are displayed instead.
@@ -120,7 +130,7 @@ If all 8 upper RAM IC's are found to be faulty, the machine is either a 16K mode
 
 ### 128K Tests
 
-All memory banks are tested in turn by paging them in to the C000-FFFF address range, except bank 5 
+All memory banks are tested in turn by paging them in to the C000-FFFF address range, except bank 5
 which represents the lower 16K of memory on 128K machines. Failures are noted against each bank, and
 again the IC's responsible for failure are displayed when testing is concluded.
 
@@ -129,15 +139,15 @@ a misdetection of a 48K machine as a 128K, or an issue with the PAL/HAL/ULA IC's
 
 ## Interrupt Testing
 
-When memory testing is complete, the results are displayed and then an attempt is made to verify 
-correct interrupt generation and handling. This is indicated by a message 'Testing interrupts...' 
-accompanied by a (hopefully) increasing counter, and if running on a DiagBoard the LED's should 
+When memory testing is complete, the results are displayed and then an attempt is made to verify
+correct interrupt generation and handling. This is indicated by a message 'Testing interrupts...'
+accompanied by a (hopefully) increasing counter, and if running on a DiagBoard the LED's should
 be flashing in a pattern that reflects the LSB of the counter.
 
 
 # ROM Paging (DiagBoard/SMART Card only)
 
-When testing is complete, if running on a DiagBoard or SMART Card the machine will attempt to page in the Spectrum's own ROM following a brief countdown. If successful, the machine should reset to BASIC as if the 
+When testing is complete, if running on a DiagBoard or SMART Card the machine will attempt to page in the Spectrum's own ROM following a brief countdown. If successful, the machine should reset to BASIC as if the
 machine had been just powered on.
 
 
@@ -145,26 +155,26 @@ machine had been just powered on.
 
 ## Testcard
 
-If the SPACE key is held down when the machine is powered on, following the initialisation tones a 
-colour test card will be displayed, accompanied by a repeating tone. This is intended to facilitate 
+If the SPACE key is held down when the machine is powered on, following the initialisation tones a
+colour test card will be displayed, accompanied by a repeating tone. This is intended to facilitate
 tuning of VR1/VR2 pots on Issue 1 or 2 machines.
 
-Holding down the Break key (or Caps Shift/Space) will reset to BASIC (on DiagBoard/SMART hardware) or 
+Holding down the Break key (or Caps Shift/Space) will reset to BASIC (on supported hardware) or
 restart the firmware (other devices).
 
-Holding down the 'A' key will switch tone generation to the AY chip if present, otherwise silence will be heard. All three channels are exercised by this test (which is based on [BLITS](http://en.wikipedia.org/wiki/Black_%26_Lane%27s_Ident_Tones_for_Surround)).
+Holding down the 'A' key will switch tone generation to the AY chip if present. All three channels are exercised by this test (which is based on [BLITS](http://en.wikipedia.org/wiki/Black_%26_Lane%27s_Ident_Tones_for_Surround)).
 
 ![Test card being displayed](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/testcard.jpg)
 
 
 ## Soak Test
 
-If the 'S' key is held down when the machine is powered on, the firmware enters soak test mode 
+If the 'S' key is held down when the machine is powered on, the firmware enters soak test mode
 (signified by a third high pitched tone immediately after the initialisation tones). This performs
 repeated memory testing, looping back to the start after each successful test.
 
 When testing upper RAM (48K) or 128K memory, soak test mode is indicated as a counter at the bottom
-of the screen of the form 'Soak test: iteration xxxxx'. This may be used as a guide to how long soak 
+of the screen of the form 'Soak test: iteration xxxxx'. This may be used as a guide to how long soak
 testing has been running for.
 
 All tests are executed identically and in the same order as in normal test mode, except for the
@@ -175,13 +185,13 @@ the firmware commences the next test iteration after a short delay.
 
 ![A successful soak test iteration](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SoakTest.jpg)
 
-If a lower RAM failure is detected, soak test mode is indicated by a narrow yellow border 
+If a lower RAM failure is detected, soak test mode is indicated by a narrow yellow border
 stripe at the bottom of the screen.
 
-A failure detected during soak testing will halt testing (except where no upper memory is found 
+A failure detected during soak testing will halt testing (except where no upper memory is found
 working; this will be the case if testing a 16K Spectrum).
 
-If the ROM checksum test fails (and therefore the machine type cannot be determined), the firmware 
+If the ROM checksum test fails (and therefore the machine type cannot be determined), the firmware
 assumes 48K hardware and continues testing as such.
 
 
@@ -192,8 +202,8 @@ ULA Test screen will be shown. This is a rudimentary facility to allow basic ULA
 be verified.
 
 The values read from Port 0xFE are displayed following the 'ULA Read' message, set bits are rendered
-as white ink on black paper, reset bits as the inverse. 
-Pressing keys on the keyboard influences the values of bits 0-4 as you would expect, and allow the 
+as white ink on black paper, reset bits as the inverse.
+Pressing keys on the keyboard influences the values of bits 0-4 as you would expect, and allow the
 full keyboard to be verified.
 
 Holding down the 1 key will output a tone via the MIC port of the ULA, accompanied by red/cyan stripes.
@@ -206,15 +216,39 @@ Holding down the 3 key will output all possible colours as a rainbow border patt
 that this functionality is operating successfully.
 
 Holding down the 4 key will, on 128K machines, test the shadow screen switching functionality by overlaying the screen with green bars on the screen and in the border. A problem with screen switching would result in the entire screen becoming green, or stripes in the border only (which is what 48K users will see if selecting this test).
- 
-A moving multicolour stripe is displayed to allow verification of interrupt functionality and frequency. If the firmware detects missed interrupts or too many interrupts, then the words 'FAIL FAIL FAIL' will be displayed in the middle of the line that the stripe occupies.
+
+A moving multicolour stripe is displayed to allow verification of interrupt functionality and frequency. If the firmware detects missed interrupts or too many interrupts, then the words 'FAIL FAIL FAIL' will be displayed in the middle of the line that the stripe occupies. If this occurs, you may also observe a thin red stripe in the border (this would ordinarily appear immediately after vertical sync and is only visible by adjusting the vertical hold control, if you have a suitably aged TV).
 
 When holding down keys 1,2 or 3, interrupts are disabled and the multicolour stripe will be paused until the key is released.
 
-As with the test card, holding down the Break key (or Caps Shift/Space) will reset to BASIC 
+If a tape is played back during this test, then black and white loading stripes will appear in the border. This will allow the azimuth angle of the tape deck to be adjusted to achieve more uniform stripes, and therefore more reliable loading,
+
+As with the test card, holding down the Break key (or Caps Shift/Space) will reset to BASIC
 (on DiagBoard/SMART hardware) or restart the firmware (other devices).
 
 ![ULA test in progress.](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/ulatest.jpg)
+
+## Keyboard Tester
+
+The firmware includes a simple keyboard test so that the membrane in the machine under test can be verified. It is activated by either holding down the K key on startup, or by triggering an NMI at any point during testing (this can be done using the NMI button on the Retroleum SMART card, or by any supported interface that includes such a button).
+
+A representation of the Spectrum's keyboard is displayed, and when a key is pressed, the corresponding key on the on-screen keyboard will light up, accompanied by a short beep.
+
+Holding down Caps Shift/Space or BREAK will exit the test and return to BASIC (supported devices) or restart testing (unsupported devices).
+
+
+## Memory Browser
+
+Holding down the 'M' key on startup enters memory browser mode, which allows the ROM/RAM space to be examined, browsed and modified. All available ROM and RAM banks can be paged in for inspection, and entering hexadecimal values directly will immediately modify the byte upon which the cursor is positioned.
+
+ROM space is highlighted in red to indicated that it cannot be modified.
+
+Holding down Caps Shift/Space or BREAK wil exit the browser and return to BASIC (supported devices) or restart testing (unsupported devices).
+
+
+## Firmware Details
+
+These can be accessed by holding down the Symbol Shift key on startup, and display version information and other build information. In the event that the firmware malfunctions or does something unexpected, please note the information represented here and provide it to me along with your bug report.
 
 
 # Testing Details
@@ -224,10 +258,10 @@ There are four distinct types of memory test performed on each block of memory, 
 
 ## Walk Test
 
-This is a very simple test - all it does is set each bit and reset each bit in memory, checking the memory 
+This is a very simple test - all it does is set each bit and reset each bit in memory, checking the memory
 holds the desired value on each iteration. If the test fails here, it means the failed RAM chip simply isn't
-reliably (or at all) able to be set to a given value. This can be caused by a failed chip or a bad solder 
-joint or broken PCB track. (When testing lower RAM, you can often see this once tests halt, 
+reliably (or at all) able to be set to a given value. This can be caused by a failed chip or a bad solder
+joint or broken PCB track. (When testing lower RAM, you can often see this once tests halt,
 by vertical lines 1 pixel wide running down the screen being visible)
 
 This test will also show up failures in logic caused by data bus lines being shorted together.
@@ -235,21 +269,21 @@ This test will also show up failures in logic caused by data bus lines being sho
 
 ## Inversion Test
 
-Many faulty chips can pass the first test sequence. This test looks for faults where setting or resetting 
-a bit in memory causes another bit to erroneously be set or reset. The tests consist of setting all of the 
+Many faulty chips can pass the first test sequence. This test looks for faults where setting or resetting
+a bit in memory causes another bit to erroneously be set or reset. The tests consist of setting all of the
 memory bank to zero, and then writing 1s in all even memory addresses, and then checking the pattern is
-as expected. The test is run again - memory is blanked, then odd addresses are written to, and the 
-pattern checked. Then, all of the ememory bank is set to 1, and even addresses are reset and tested. 
+as expected. The test is run again - memory is blanked, then odd addresses are written to, and the
+pattern checked. Then, all of the ememory bank is set to 1, and even addresses are reset and tested.
 Finally, memory is all set to 1 again and odd addresses are reset and tested.
 
 If the memory fails the inversion test, you can often get some insight into what is happening by watching
-the screen if it's lower RAM that has failed (and if your Spectrum won't boot normally at all, this is 
-highly likely). You should see alternating black and white vertical stripes appear on the screen. If a 
-set of stripes is anything other than black or white, setting the bit in the failed memory likely sets 
+the screen if it's lower RAM that has failed (and if your Spectrum won't boot normally at all, this is
+highly likely). You should see alternating black and white vertical stripes appear on the screen. If a
+set of stripes is anything other than black or white, setting the bit in the failed memory likely sets
 the entire contents of the chip to that value. It's likely the row/column select circuitry in the failed
 chip has a fault in that case. Other failures can be simply one or two adjacent bits getting flipped in
-the wrong place. This may not be visible by the screen even if it's happened in lower RAM (the portion 
-of RAM that the frame buffer occupies might be working fine). 
+the wrong place. This may not be visible by the screen even if it's happened in lower RAM (the portion
+of RAM that the frame buffer occupies might be working fine).
 
 
 ## March Test
@@ -260,23 +294,23 @@ locations to be written erroneously. The algorithm used works as follows:
 - Step 1: Write 0 in ascending addressing order;
 - Step 2: Read 0 and write 255, again with ascending addressing order;
 - Step 3: Read 255 and write 0 with descending addressing order;
-- Step 4: read 0 with descending addressing order. 
+- Step 4: read 0 with descending addressing order.
 
 
 ## Random Fill Test
 
-There are some more subtle kinds of failure that the inversion or March test won't pick up, such as 
-setting a memory bit in the faulty chip causing a bit to be set somewhere in the other half of the 
+There are some more subtle kinds of failure that the inversion or March test won't pick up, such as
+setting a memory bit in the faulty chip causing a bit to be set somewhere in the other half of the
 chip to be set. The random fill test tries to shake these out.
 
-The routine uses a 16 bit pseudo random number generator to fill the memory bank with values, and 
-then restarts the random number generator with the starting seed, and compares the output of the 
+The routine uses a 16 bit pseudo random number generator to fill the memory bank with values, and
+then restarts the random number generator with the starting seed, and compares the output of the
 random number generator with what is held in memory. Memory is filled from bottom to top with one
 pattern, verified, then top to bottom with another pattern and verified again.
 
-When lower RAM is tested, you should see a scrambled pattern of random pixels and attributes 
+When lower RAM is tested, you should see a scrambled pattern of random pixels and attributes
 on the screen.
 
-Memory failures in this test are most likely problems with the chip's row/column select circuitry. 
-For example, if the most significant bit gets stuck on for column access, setting a bit at location 
-0 in the chip will also set location 8192 in the case of a 4116. 
+Memory failures in this test are most likely problems with the chip's row/column select circuitry.
+For example, if the most significant bit gets stuck on for column access, setting a bit at location
+0 in the chip will also set location 8192 in the case of a 4116.
