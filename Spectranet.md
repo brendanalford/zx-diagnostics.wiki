@@ -51,16 +51,13 @@ For each module, follow these steps:
 - If adding a module, select option A (Add a ROM module), else select option B (Replace an existing module)
 - Enter the module's location number (e.g. 09, 0A)
 - When the 'Listening on x.x.x.x port 2000' message appears, enter either of the following on your PC:
-
-
-	%tapein "installer.tap": LOAD ""
-
+ 
     ethup x.x.x.x testmodule1.module (for module 1)
   
   or -
-
+  
     ethup x.x.x.x testmodule2.module (module 2)
-
+  
 where x.x.x.x is the IP address displayed by the Spectrum when listening.
 
 - Exit and restart your Spectrum.
