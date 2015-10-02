@@ -53,6 +53,9 @@ For each module, follow these steps:
 - When the 'Listening on x.x.x.x port 2000' message appears, enter either of the following on your PC:
 
 	ethup x.x.x.x testmodule1.module (for module 1)
+  
+  or -
+
 	ethup x.x.x.x testmodule2.module (module 2)
 
   where x.x.x.x is the IP address displayed by the Spectrum when listening.
