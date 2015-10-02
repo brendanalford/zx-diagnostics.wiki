@@ -46,10 +46,18 @@ Download the ethup.exe tool and prepare a directory containing the tool and the 
 
 For each module, follow these steps:
 
--	Invoke the Spectranet NMI menu by closing jumper J1 on the Spectranet momentarily
-- Select option B, Manage ROM modules
+- Invoke the Spectranet NMI menu by closing jumper S1 on the Spectranet momentarily
+- Select option B (Add and remove ROM modules)
+- If adding a module, select option A (Add a ROM module), else select option B (Replace an existing module)
+- Enter the module's location number (e.g. 09, 0A)
+- When the 'Listening on x.x.x.x port 2000' message appears, enter either of the following on your PC:
 
-(XXX insert information about use of ethup.exe here)
+    ethup x.x.x.x testmodule1.module (for module 1)
+    ethup x.x.x.x testmodule2.module (module 2)
+
+where x.x.x.x is the IP address displayed by the Spectrum when listening.
+
+- Exit and restart your Spectrum.
 
 
 # How to Use
