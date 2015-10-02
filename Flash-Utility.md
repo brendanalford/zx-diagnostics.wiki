@@ -52,7 +52,9 @@ the contents of ROM pages. Start the flash utility from ZX BASIC by typing:
 
     OUT 31,36
 
-This works from either 48K or 128K BASIC. Note that it copies the flash utility to RAM at address 57344 (and will overwrite anything that's sitting there). The flash utility will not work with the Spectrum/Flash jumper set to Flash. This is because this inverts the ROMCS bit (to determine which ROM - the Spectrum's ROM, or page 0 of the flash chip) - so when the flash utility tries to page in a new ROM page, it falls over).
+This works from either 48K or 128K BASIC. Note that it copies the flash utility to RAM at address 57344 (and will overwrite anything that's sitting there). Therefore, to accommodate the utility and any ROM images to be flashed, you'll need to lower RAMTOP below 32768 before issuing the OUT command above, otherwise the utility will give you an error message along with an 'M RAMTOP no good error' report.
+
+The flash utility will not work with the Spectrum/Flash jumper set to Flash. This is because this inverts the ROMCS bit (to determine which ROM - the Spectrum's ROM, or page 0 of the flash chip) - so when the flash utility tries to page in a new ROM page, it falls over).
 
 This is important to note in case you feel like invoking the flash utility if you have something like the Gosh Wonderful ZX BASIC ROM in page 0, and have set the jumper to Flash so the Spectrum initializes from this instead of its own ROM.
 
