@@ -5,6 +5,7 @@ By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith.
 
+(Please note - this documentation is in the progress of being updated for the forthcoming v0.32 release.)
 
 # Introduction 
 
