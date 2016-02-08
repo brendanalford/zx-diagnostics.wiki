@@ -5,8 +5,6 @@ By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith.
 
-(Please note - this documentation is in the progress of being updated for the forthcoming v0.32 release.)
-
 # Introduction
 
 These tests are based on the [ROM based diagnostics](https://github.com/brendanalford/zx-diagnostics/wiki/Firmware) and have been specially built to work as loadable ROM modules on a Spectranet device. The test output can either be viewed locally on the host computer's video output (as with the ROM based tests), or a connection can be made to the host computer via Telnet session, where the test output can be viewed remotely.
