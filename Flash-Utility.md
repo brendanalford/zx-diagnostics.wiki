@@ -41,7 +41,7 @@ You should now see the following:
 
 ![Flash Utility Main Menu](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Flash1.jpg)
 
-Now press W. A new menu will appear, with a listing of 16K pages. The flash utility is designed
+Now press Enter, then W. A new menu will appear, with a listing of 16K pages. The flash utility is designed
 to live in page 4, so press 4. Now the flash utility is in ROM...
 
 The last step put the flash utility in page 4, so it's always there whenever you want to change
