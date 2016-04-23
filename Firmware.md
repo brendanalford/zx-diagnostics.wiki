@@ -38,7 +38,7 @@ batch file which will build the diagnostic firmware, which will be named 'testro
 Testrom.sjasm is the project file for the assembler if modifications need to be made,
 in this case some familiarity with the tools must be assumed.
 
-Alternatively, binary and Spectrum .TAP file versions of the firmware can be obtained from the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.32/Release-v0.32.zip), as testrom.bin and testrom.tap.
+Alternatively, binary and Spectrum .TAP file versions of the firmware can be obtained from the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.33/Release-v0.33.zip), as testrom.bin and testrom.tap.
 
 
 # How to Use
@@ -58,6 +58,8 @@ this confirms that the machine is running, at least the CPU and ULA are working 
 are no issues with the address or data buses on the machine under test that prevent code execution.
 If running with a Diagnostic Board (henceforth referred to as a DiagBoard), the eight LED's will
 light briefly then go out - this confirms that the DiagBoard I/O is working correctly.
+
+If the display is active, you should see a line of text in the middle briefly, outlining hot keys and their purpose. The various areas of functionality are described in following sections.
 
 The firmware will then execute some memory tests on the lower 16K of RAM which are described below.
 
@@ -163,8 +165,12 @@ If the SPACE key is held down when the machine is powered on, following the init
 colour test card will be displayed, accompanied by a repeating tone. This is intended to facilitate
 tuning of VR1/VR2 pots on Issue 1 or 2 machines.
 
+The test card can also be displayed by holding a joystick attached to either a Kempston compatible interface, or an Interface 2 (Port 1) compatible interface to the left.
+
 Holding down the Break key (or Caps Shift/Space) will reset to BASIC (on supported hardware) or
 restart the firmware (other devices).
+
+If the repeating tone is not desired, holding down the Q key silences the tone.
 
 Holding down the 'A' key will switch tone generation to the AY chip if present. All three channels are exercised by this test (which is based on [BLITS](http://en.wikipedia.org/wiki/Black_%26_Lane%27s_Ident_Tones_for_Surround)).
 
@@ -207,6 +213,8 @@ If the 'U' key is held down when the machine is powered on, following the initia
 ULA Test screen will be shown. This is a rudimentary facility to allow basic ULA functionality to
 be verified.
 
+The ULA test can also be launched by holding a joystick attached to either a Kempston compatible interface, or an Interface 2 (Port 1) compatible interface to the right.
+
 The values read from Port 0xFE are displayed following the 'ULA Read' message, set bits are rendered
 as white ink on black paper, reset bits as the inverse.
 Pressing keys on the keyboard influences the values of bits 0-4 as you would expect, and allow the
@@ -222,6 +230,8 @@ Holding down the 3 key will output all possible colours as a rainbow border patt
 that this functionality is operating successfully.
 
 Holding down the 4 key will, on 128K machines, test the shadow screen switching functionality by overlaying the screen with green bars on the screen and in the border. A problem with screen switching would result in the entire screen becoming green, or stripes in the border only (which is what 48K users will see if selecting this test). If the stripes continue to move a couple of seconds after the 4 key is held, then this indicates an issue with paging port contention (the stripes should move a little but then settle into a non-moving display).
+
+Holding down the 5 key will test the ULA addressing - this works by writing values to the ULA port 254 (0xFE) and to port 255 (0xFF) alternately. If all is well you should see a flashing green/white border. However if the ULA is responding to OUT's not meant for it, then you should see a red and white flashing border, or some other indeterminate state which will be dependent on the specific failure encountered.
 
 A moving multicolour stripe is displayed to allow verification of interrupt functionality and frequency. If the firmware detects missed interrupts or too many interrupts, then the words 'FAIL FAIL FAIL' will be displayed in the middle of the line that the stripe occupies. If this occurs, you may also observe a thin red stripe in the border (this would ordinarily appear immediately after vertical sync and is only visible by adjusting the vertical hold control, if you have a suitably aged TV).
 
@@ -247,9 +257,11 @@ Holding down Caps Shift/Space or BREAK will exit the test and return to BASIC (s
 
 Holding down the 'M' key on startup enters memory browser mode, which allows the ROM/RAM space to be examined, browsed and modified. All available ROM and RAM banks can be paged in for inspection, and entering hexadecimal values directly will immediately modify the byte upon which the cursor is positioned.
 
-ROM space is highlighted in red to indicated that it cannot be modified.
+ROM space is highlighted in red to indicated that it cannot be modified. 
 
-Holding down Caps Shift/Space or BREAK wil exit the browser and return to BASIC (supported devices) or restart testing (unsupported devices).
+On the ZXC3 and ZXC4 cartridges, the memory space between 0x3FC0 and 0x3FFF cannot be read or modified and will be displayed as all FF's. This is due to the way the ZXC3/ZXC4 cartridges perform their memory mapping.
+
+Holding down Caps Shift/Space or BREAK will exit the browser and return to BASIC (supported devices) or restart testing (unsupported devices).
 
 
 ## Firmware Details
@@ -316,6 +328,8 @@ pattern, verified, then top to bottom with another pattern and verified again.
 
 When lower RAM is tested, you should see a scrambled pattern of random pixels and attributes
 on the screen.
+
+During soak testing, there is a delay between writing the random pattern and reading back the values. This is intended to catch situations where memory may not be refreshed properly and begins to degrade after time.
 
 Memory failures in this test are most likely problems with the chip's row/column select circuitry.
 For example, if the most significant bit gets stuck on for column access, setting a bit at location
