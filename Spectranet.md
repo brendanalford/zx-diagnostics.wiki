@@ -36,7 +36,7 @@ The installer will confirm whether it is being installed into new available slot
 
 ![ZX Diagnostics being installed to the Spectranet](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SpectranetInstall.jpg)
 
-Having confirmed the installation, the border will briefly turn red (to signify the ROM space is being erased to clear the target area for installation), and then you will see multicoloured stripes for a couple of seconds. The installer will then confirm that the modules were installed successfully, you may then restart in order to use ZX Diagnostics from the Spectranet.
+Having confirmed the installation, after a couple of seconds the installer will then confirm that the modules were installed successfully. You may then restart in order to use ZX Diagnostics from the Spectranet.
 
 The other means of installing is to use the Spectranet's ROM manager to install the two ROM modules. This is a slightly more involved process so should be considered for expert users only.
 
