@@ -14,7 +14,7 @@ The Diagnostic Board, as it uses Flash memory, is capable of being programmed in
 
 The utility is structured such that it can be built using the sjasmplus assembler. Assuming sjasmplus is on your path, all that needs to be done is to run the build.bat batch file which will build the flash utility, which will be named 'flashutil.bin', and a version designed to live in the flash memory itself, named 'flashutilrom.bin'.
 
-Alternatively, binaries and Spectrum .TAP files containing these binaries are available as part of the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.32/Release-v0.32.zip), in the FlashUtils folder.
+Alternatively, binaries and Spectrum .TAP files containing these binaries are available as part of the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.33/Release-v0.33.zip), in the FlashUtils folder.
 
 
 # How to Use
