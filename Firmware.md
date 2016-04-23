@@ -215,8 +215,11 @@ be verified.
 
 The ULA test can also be launched by holding a joystick attached to either a Kempston compatible interface, or an Interface 2 (Port 1) compatible interface to the right.
 
+The ULA type is autodetected and displayed at the top of the screen, if this is not as expected there may be an issue with your ULA, transistor TR6, or the machine's timing in general.
+
 The values read from Port 0xFE are displayed following the 'ULA Read' message, set bits are rendered
-as white ink on black paper, reset bits as the inverse.
+as white ink on black paper, reset bits as the inverse. The EAR bit is also rendered in the border as black and white loading stripes, and may be used to check azimuth adjustment on a connected or built-in cassette recorder.
+
 Pressing keys on the keyboard influences the values of bits 0-4 as you would expect, and allow the
 full keyboard to be verified.
 
