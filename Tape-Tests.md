@@ -9,7 +9,7 @@ Original version by Dylan Smith.
 
 These tests are based on the [ROM based diagnostics](https://github.com/brendanalford/zx-diagnostics/wiki/Firmware) and are intended to assist in diagnosing memory problems that may manifest themselves but where the Spectrum itself is partially working (for example, minor screen corruption, ability to run 16K games only etc), and where a device allowing the Spectrum ROM to be replaced or paged out is not available.
 
-They are provided in .TAP file format to be loaded directly via an app like TapDancer, Speccy Tape, Tapir etc., or for use with a DivMMC or similar device. The TAP image can be found in the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.32/Release-v0.32.zip), in the TestTape folder.
+They are provided in .TAP file format to be loaded directly via an app like TapDancer, Speccy Tape, Tapir etc., or for use with a DivMMC or similar device. The TAP image can be found in the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.33/Release-v0.33.zip), in the TestTape folder.
 
 # How to Build
 
