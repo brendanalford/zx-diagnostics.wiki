@@ -9,7 +9,7 @@ Original version by Dylan Smith.
 
 These tests are based on the [ROM based diagnostics](https://github.com/brendanalford/zx-diagnostics/wiki/Firmware) and have been specially built to work as loadable ROM modules on a Spectranet device. The test output can either be viewed locally on the host computer's video output (as with the ROM based tests), or a connection can be made to the host computer via Telnet session, where the test output can be viewed remotely.
 
-They are provided in .TAP file format to be loaded directly via an app like TapDancer, Speccy Tape, Tapir etc., or to be loaded via a mounted filesystem using the Spectranet itself. The TAP image can be found within the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.32/Release-v0.32.zip), in the Spectranet folder.
+They are provided in .TAP file format to be loaded directly via an app like TapDancer, Speccy Tape, Tapir etc., or to be loaded via a mounted filesystem using the Spectranet itself. The TAP image can be found within the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.33/Release-v0.33.zip), in the Spectranet folder.
 
 # How to Build
 
