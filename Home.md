@@ -12,3 +12,4 @@ See the following pages for details of this diagnostic suite:
 - [Spectranet](https://github.com/brendanalford/zx-diagnostics/wiki/Spectranet) - A version of the diagnostic ROM specifically designed for the Alioth Spectranet peripheral
 - [Hardware](https://github.com/brendanalford/zx-diagnostics/wiki/Hardware) - the DiagBoard hardware and its design, and how it works
 - [Flash Utility](https://github.com/brendanalford/zx-diagnostics/wiki/Flash-Utility) - utility provided to manage flashing of firmware images to the DiagBoard Flash memory
+- [FAQ](https://github.com/brendanalford/zx-diagnostics/wiki/FAQ) - When RTFM just won't do :)
