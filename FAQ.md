@@ -3,7 +3,7 @@ ZX Spectrum Diagnostics
 
 By Brendan Alford (brendanalford@eircom.net)
 
-Frequently Asked Questions
+# Frequently Asked Questions
 
 How do I load zx-diagnostics on to the Retroleum SMART Card?
 
