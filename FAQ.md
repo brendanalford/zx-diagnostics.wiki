@@ -1,1 +1,25 @@
-blah
+ZX Spectrum Diagnostics
+=======================
+
+By Brendan Alford (brendanalford@eircom.net)
+
+Frequently Asked Questions
+
+How do I load zx-diagnostics on to the Retroleum SMART Card?
+
+# How do I load zx-diagnostics on to the Retroleum SMART Card?
+
+The procedure is as follows:
+
+* Copy the testrom.bin file from [the release archive](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.33/Release-v0.33.zip) to the SD card.
+* Connect SMART card to Spectrum and set DIP switches as follows:
+  * DIP 2 - ON (enables Flash write)
+  * DIP 3 - OFF (disable boot to diagnostics)
+* Turn Spectrum on and hit Space at boot screen to enter ROM select screen
+* Press Enter as prompted to enter the ROM manager
+* Select option 2 (Load ROM to a bank)
+* Select Bank B (diagnostics are run from this bank when DIP 3 is set to ON)
+* Select C to load from SD card
+* Choose the testrom.bin file you copied to SD card earlier
+* Wait for confirmation that the programming operation succeeded
+*Power off, set DIP 2 to OFF and DIP 3 to ON to use zx-diagnostics without a keyboard attached.
