@@ -5,9 +5,9 @@ By Brendan Alford (brendanalford@eircom.net)
 
 # Frequently Asked Questions
 
-How do I load zx-diagnostics on to the Retroleum SMART Card?
+[How do I load zx-diagnostics on a Retroleum SMART Card?](https://github.com/brendanalford/zx-diagnostics/wiki/FAQ#how-do-i-load-zx-diagnostics-on-a-retroleum-smart-card)
 
-# How do I load zx-diagnostics on to the Retroleum SMART Card?
+# How do I load zx-diagnostics on a Retroleum SMART Card?
 
 The procedure is as follows:
 
