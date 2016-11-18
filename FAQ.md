@@ -6,6 +6,7 @@ By Brendan Alford (brendanalford@eircom.net)
 # Frequently Asked Questions
 
 [How do I load zx-diagnostics on a Retroleum SMART Card?](https://github.com/brendanalford/zx-diagnostics/wiki/FAQ#how-do-i-load-zx-diagnostics-on-a-retroleum-smart-card)
+Why does the ROM test fail when running zx-diagnostics from ZXC3 or ZXC4 devices?
 
 # How do I load zx-diagnostics on a Retroleum SMART Card?
 
@@ -23,3 +24,7 @@ The procedure is as follows:
 * Choose the testrom.bin file you copied to SD card earlier
 * Wait for confirmation that the programming operation succeeded
 *Power off, set DIP 2 to OFF and DIP 3 to ON to use zx-diagnostics without a keyboard attached.
+
+# Why does the ROM test fail when running zx-diagnostics from ZXC3 or ZXC4 devices?
+
+This is usually caused by a setting in the ZX ROM Cartridge Creator utility called 'Paging Locked' that is set for each ROM image. It needs to be set to 'None' so that zx-diagnostics can page in and out both its own ROM, and access 128K paging if running on 128K machines.
