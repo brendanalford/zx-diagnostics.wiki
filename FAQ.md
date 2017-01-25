@@ -24,7 +24,7 @@ The procedure is as follows:
 * Select C to load from SD card
 * Choose the testrom.bin file you copied to SD card earlier
 * Wait for confirmation that the programming operation succeeded
-*Power off, set DIP 2 to OFF and DIP 3 to ON to use zx-diagnostics without a keyboard attached.
+* Power off, set DIP 2 to OFF and DIP 3 to ON to use zx-diagnostics without a keyboard attached.
 
 # Why does the ROM test fail when running zx-diagnostics from ZXC3 or ZXC4 devices?
 
