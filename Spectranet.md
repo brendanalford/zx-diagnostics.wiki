@@ -7,7 +7,7 @@ Original version by Dylan Smith.
 
 # Introduction
 
-Important note: The Spectranet diagnostics have been deprecated as of v0.35. The last release to include support is v0.33, release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.33/Release-v0.33.zip).
+**Important note: The Spectranet diagnostics have been deprecated as of v0.35. The last release to include support is v0.33, release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.33/Release-v0.33.zip).**
 
 These tests are based on the [ROM based diagnostics](https://github.com/brendanalford/zx-diagnostics/wiki/Firmware) and have been specially built to work as loadable ROM modules on a Spectranet device. The test output can either be viewed locally on the host computer's video output (as with the ROM based tests), or a connection can be made to the host computer via Telnet session, where the test output can be viewed remotely.
 
