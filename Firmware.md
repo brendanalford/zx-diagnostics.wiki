@@ -24,6 +24,10 @@ Also ensure that when writing the image to the cartridge, the 'Paging Locked' op
 
 Please consult [Paul Farrow's ZXC4 pages](http://www.fruitcake.plus.com/Sinclair/Interface2/Cartridges/Interface2_RC_ZXC4.htm) for more information.
 
+The [Dandanator Mini](http://dandare.es/Proyectos_Dandare/ZX_Dandanator!_Mini.html) board is supported officially from v0.35 onwards. The Dandanator ROM generator includes these diagnostics by default, but upgrading can be achieved by supplying the new testrom.bin image via File->Preferences->Dandanator Mini and setting the 'Extra ROM' and associated message. 
+
+Please consult the website linked above for further details (in Spanish).
+
 The Diagnostic Board hardware's original layout and gerber files are available at the above
 (archived) link, however these are in the process of being updated for a more modern layout
 and component availability. Those with the ability to construct their own may make use
@@ -53,11 +57,10 @@ attempting a Spectrum repair, it's assumed you know what you are doing :)
 
 Plug in the device containing the diagnostic firmware and power on the machine.
 
-You should hear two distinct tones (and see a blue, then green border if the display is active) -
-this confirms that the machine is running, at least the CPU and ULA are working and that there
-are no issues with the address or data buses on the machine under test that prevent code execution.
+You should hear eight short beeps (about half a second apart) followed by two distinct tones (and see a blue, then green border if the display is active) - this confirms that the machine is running, at least the CPU and ULA are working and that there are no issues with the address or data buses on the machine under test that prevent code execution.
+
 If running with a Diagnostic Board (henceforth referred to as a DiagBoard), the eight LED's will
-light briefly then go out - this confirms that the DiagBoard I/O is working correctly.
+light briefly then go out one by one in time with the short beeps - this confirms that the DiagBoard I/O is working correctly.
 
 If the display is active, you should see a line of text in the middle briefly, outlining hot keys and their purpose. The various areas of functionality are described in following sections.
 
@@ -201,7 +204,7 @@ If a lower RAM failure is detected, soak test mode is indicated by a narrow yell
 stripe at the bottom of the screen.
 
 A failure detected during soak testing will halt testing (except where no upper memory is found
-working; this will be the case if testing a 16K Spectrum).
+working; this will be the case if testing a 16K Spectrum). Repeated tones will also sound to alert an absent operator of the failure.
 
 If the ROM checksum test fails (and therefore the machine type cannot be determined), the firmware
 assumes 48K hardware and continues testing as such.
@@ -243,7 +246,7 @@ When holding down keys 1,2 or 3, interrupts are disabled and the multicolour str
 If a tape is played back during this test, then black and white loading stripes will appear in the border. This will allow the azimuth angle of the tape deck to be adjusted to achieve more uniform stripes, and therefore more reliable loading,
 
 As with the test card, holding down the Break key (or Caps Shift/Space) will reset to BASIC
-(on DiagBoard/SMART hardware) or restart the firmware (other devices).
+(on appropriate diagnostic hardware) or restart the firmware (other devices).
 
 ![ULA test in progress.](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/ulatest.jpg)
 
@@ -260,7 +263,13 @@ Holding down Caps Shift/Space or BREAK will exit the test and return to BASIC (s
 
 Holding down the 'M' key on startup enters memory browser mode, which allows the ROM/RAM space to be examined, browsed and modified. All available ROM and RAM banks can be paged in for inspection, and entering hexadecimal values directly will immediately modify the byte upon which the cursor is positioned.
 
-ROM space is highlighted in red to indicated that it cannot be modified. 
+ROM space is highlighted in red to indicated that it cannot be modified, RAM space is displayed in blue.
+
+The cursor keys can be used to move the highlighted memory location, or you can go directly to an address by pressing G followed by its 4-digit hexadecimal address (e.g. G 5B00). Z and X move the display up or down a page respectively.
+
+Keys 0-9 and A-F can be used to alter data if the cursor is currently pointing at RAM address space.
+
+R followed by a number will page the given ROM number in (if on a 128k machine), and P followed by a number will page that given RAM bank into location C000-FFFF on 128k machines. 
 
 On the ZXC3 and ZXC4 cartridges, the memory space between 0x3FC0 and 0x3FFF cannot be read or modified and will be displayed as all FF's. This is due to the way the ZXC3/ZXC4 cartridges perform their memory mapping.
 
