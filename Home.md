@@ -5,6 +5,8 @@ By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith.
 
+_Please note that this documentation is currently being updated for the v0.35 release._
+
 See the following pages for details of this diagnostic suite:
 
 - [Firmware](https://github.com/brendanalford/zx-diagnostics/wiki/Firmware) - the diagnostic ROM and its usage
