@@ -62,7 +62,7 @@ You should hear eight short beeps (about half a second apart) followed by two di
 If running with a Diagnostic Board (henceforth referred to as a DiagBoard), the eight LED's will
 light briefly then go out one by one in time with the short beeps - this confirms that the DiagBoard I/O is working correctly.
 
-If the display is active, you should see a line of text in the middle briefly, outlining hot keys and their purpose. The various areas of functionality are described in following sections.
+If the display is active, you should see a line of text in the middle briefly, outlining hot keys and their purpose. The various areas of functionality are described in following sections. At the end of this period the border will cycle through all available colours as part of a very basic ULA test.
 
 The firmware will then execute some memory tests on the lower 16K of RAM which are described below.
 
@@ -113,7 +113,7 @@ If running on a DiagBoard, SMART card or ZXC3/ZXC4 cartridge, the firmware will 
 
 If the ROM is corrupt or missing, then this test will fail with the message 'Unknown or corrupt ROM' and the user will be prompted to select the type of machine being tested.
 
-If another non-supported ROM device is being used, or the system ROM has been replaced by an EEPROM containing the diagnostic image, the message 'Diagnostic hardware not found' will be displayed and the user will be prompted to select the machine type.
+If another non-supported ROM device is being used, or the system ROM has been replaced by an EEPROM containing the diagnostic image, the message 'Diagnostic hardware not found' will be displayed and the user will be prompted to select the machine type. If no input is made for approximately 20 seconds, the firmware will assume 48K mode and continue with testing,
 
 **Note:** This autodetection currently does not work on +2A/+3 machines due to the /ROMOE1 and /ROMOE2 lines on these machines not being handled by the DiagBoard hardware - one will need to choose the +2A/+3 test option manually. This is not an issue when using the SMART card or a +2A/+3 fixer device.
 
