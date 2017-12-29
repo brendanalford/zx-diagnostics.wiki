@@ -97,6 +97,8 @@ a misdetection of a 48K machine as a 128K, or an issue with the PAL/HAL/ULA IC's
 
 When testing is complete, the program will then display the results of the tests then will halt. 
 
+If a failure is detected, pressing H if a ZX Printer or compatible unit is connected will produce a hard copy of the screen contents. A warning tone will be emitted if such a device is not connected or working.
+
 Returning to BASIC is not possible as the BASIC system variables will have been overwritten by the various test patterns - bear this in mind before arbitrarily loading the test program while in the middle of other work!
 
 
