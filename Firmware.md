@@ -136,7 +136,6 @@ If all 8 upper RAM IC's are found to be faulty, the machine is either a 16K mode
 ![Picture of official Sinclair 32K daughterboard for Issue 1 machines](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Issue1Ram.jpg)
 
 
-
 ### 128K Tests
 
 All memory banks are tested in turn by paging them in to the C000-FFFF address range, except bank 5
@@ -152,6 +151,10 @@ When memory testing is complete, the results are displayed and then an attempt i
 correct interrupt generation and handling. This is indicated by a message 'Testing interrupts...'
 accompanied by a (hopefully) increasing counter, and if running on a DiagBoard the LED's should
 be flashing in a pattern that reflects the LSB of the counter.
+
+## Hard Copy on Failure
+
+If a failure is detected, pressing H if a ZX Printer or compatible unit is connected will produce a hard copy of the current screen display. A warning tone will be emitted if such a device is not connected or working.
 
 
 # ROM Paging (DiagBoard/SMART Card only)
@@ -270,6 +273,8 @@ The cursor keys can be used to move the highlighted memory location, or you can 
 Keys 0-9 and A-F can be used to alter data if the cursor is currently pointing at RAM address space.
 
 R followed by a number will page the given ROM number in (if on a 128k machine), and P followed by a number will page that given RAM bank into location C000-FFFF on 128k machines. 
+
+Pressing H if a ZX Printer or compatible unit is connected will produce a hard copy of the memory browser screen. A warning tone will be emitted if such a device is not connected or working.
 
 On the ZXC3 and ZXC4 cartridges, the memory space between 0x3FC0 and 0x3FFF cannot be read or modified and will be displayed as all FF's. This is due to the way the ZXC3/ZXC4 cartridges perform their memory mapping.
 
