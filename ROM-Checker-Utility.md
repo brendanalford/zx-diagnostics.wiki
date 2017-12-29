@@ -1,6 +1,3 @@
-ROM Checker Utility
-======================================
-
 By Brendan Alford (brendanalford@eircom.net)
 
 # Introduction 
