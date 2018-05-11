@@ -20,7 +20,7 @@ The procedure is as follows:
   * DIP 2 - ON (enables Flash write)
   * DIP 3 - OFF (disable boot to diagnostics)
   * For the v2 SMART card, simply set the switch on the rear to 'Norm'.
-* Turn Spectrum on and hit Space at boot screen to enter ROM select screen
+* Turn Spectrum on and either hit Space at boot screen (Snapload v1/v2) or hold down '0' (Snapload v3) to enter ROM select screen
 * Press Enter as prompted to enter the ROM manager
 * Select option 2 (Load ROM to a bank)
 * Select Bank B (diagnostics are run from this bank when DIP 3 is set to ON)
