@@ -214,6 +214,8 @@ The ULA test can also be launched by holding a joystick attached to either a Kem
 
 The ULA type is autodetected and displayed at the top of the screen, if this is not as expected there may be an issue with your ULA, transistor TR6, or the machine's timing in general.
 
+The CPU type is also determined (NMOS being the type to be found as standard in all Spectrum models, CMOS a newer, lower powered implementation). A CMOS CPU may display software incompatibilities in very rare cases, also replacement CMOS Z80's sold on certain auction sites may be remarked NMOS parts. This test is useful for determining this fact for definite. 
+
 The values read from Port 0xFE are displayed following the 'ULA Read' message, set bits are rendered
 as white ink on black paper, reset bits as the inverse. The EAR bit is also rendered in the border as black and white loading stripes, and may be used to check azimuth adjustment on a connected or built-in cassette recorder.
 
