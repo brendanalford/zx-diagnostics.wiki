@@ -37,8 +37,8 @@ of the schematic and layout in the 'hardware' subdirectory to do this.
 
 # How to Use
 
-If you simply want to use the firmware as is, a ready to program version of the diagnostic
-firmware is provided in the release package, named 'testrom.bin'.
+You will find a ready to program version of the diagnostic
+firmware provided in the release package, named 'testrom.bin'.
 
 Since there are many different hardware devices capable of providing the ability to replace
 the Spectrum's ROM image with the diagnostic firmware, that process will not be outlined and is
