@@ -1,6 +1,3 @@
-ZX Spectrum Diagnostics
-=======================
-
 By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith.
