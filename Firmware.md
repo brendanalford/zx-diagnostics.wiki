@@ -35,18 +35,6 @@ The Diagnostic Board hardware's original layout and gerber files are available a
 and component availability. Those with the ability to construct their own may make use
 of the schematic and layout in the 'hardware' subdirectory to do this.
 
-
-# How to Build
-
-The test tool is structured such that it can be built using the sjasmplus assembler.
-Assuming sjasmplus is on your path, all that needs to be done is to run the build.bat
-batch file which will build the diagnostic firmware, which will be named 'testrom.bin'.
-Testrom.sjasm is the project file for the assembler if modifications need to be made,
-in this case some familiarity with the tools must be assumed.
-
-Alternatively, binary and Spectrum .TAP file versions of the firmware can be obtained from the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.36/Release-v0.36.zip), as testrom.bin and testrom.tap.
-
-
 # How to Use
 
 If you simply want to use the firmware as is, a ready to program version of the diagnostic
