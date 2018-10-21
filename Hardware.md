@@ -5,6 +5,8 @@ By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith.
 
+_This documentation is in the process of being updated for the release of v0.37._
+
 # Introduction
 
 First things first: the Spectrum isn't hot pluggable. To avoid killing your machine even harder (or killing a working machine if you're making other uses of the board), make sure you do the following before plugging the board into the Spectrum. This may seem like old hat, but just some reminders:
