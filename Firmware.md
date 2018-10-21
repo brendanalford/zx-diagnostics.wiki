@@ -20,7 +20,7 @@ image.
 
 **The [Retroleum SMART card](http://www.retroleum.co.uk/smart-card-for-zx-spectrum/) is supported from v0.30 onwards.** If using such a device, install it in Slot B, replacing the preloaded diagnostic firmware. See the device's user manual for full details.
 
-**The [ZXC3](http://www.fruitcake.plus.com/Sinclair/Interface2/Cartridges/Interface2_RC_ZXC3.htm)/[ZXC4](http://www.fruitcake.plus.com/Sinclair/Interface2/Cartridges/Interface2_RC_ZXC4.htm) cartridges are supported from v0.32 onwards.**
+**The Fruitcake [ZXC3](http://www.fruitcake.plus.com/Sinclair/Interface2/Cartridges/Interface2_RC_ZXC3.htm)/[ZXC4](http://www.fruitcake.plus.com/Sinclair/Interface2/Cartridges/Interface2_RC_ZXC4.htm) cartridges are supported from v0.32 onwards.**
 
 If testing a machine that will not boot, ensure that the testrom.bin image is the only ROM image on the cartridge, such that it will automatically start upon power on without invoking the ROM selection menu. 
 
