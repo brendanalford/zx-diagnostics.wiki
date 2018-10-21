@@ -11,14 +11,6 @@ _This documentation is in the process of being updated for the release of v0.37.
 
 The Diagnostic Board, as it uses Flash memory, is capable of being programmed in-circuit by the Spectrum it is connected to. The Flash utility is provided to aid users in managing ROM images written to the flash memory.
 
-
-# How to Build
-
-The utility is structured such that it can be built using the sjasmplus assembler. Assuming sjasmplus is on your path, all that needs to be done is to run the build.bat batch file which will build the flash utility, which will be named 'flashutil.bin', and a version designed to live in the flash memory itself, named 'flashutilrom.bin'.
-
-Alternatively, binaries and Spectrum .TAP files containing these binaries are available as part of the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.36/Release-v0.36.zip), in the FlashUtils folder.
-
-
 # How to Use
 
 You'll need either a tape containing an audio version of flashutil.tap, flashutilrom.tap and testrom.tap (both from the release package above), or you'll need to hook up a PC to your Spectrum with a set of audio leads, and use PlayTZX to send those three files to the Spectrum.
