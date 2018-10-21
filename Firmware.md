@@ -16,6 +16,8 @@ They are designed for use with Dylan Smith's diagnostic board (described in the 
 but can be utilised with any device that can replace the Spectrum's built in ROM with this
 image.
 
+# Supported Devices
+
 The [Retroleum SMART card](http://www.retroleum.co.uk/smart-card-for-zx-spectrum/) is also supported from v0.30 onwards. If using such a device, install it in Slot B, replacing the preloaded diagnostic firmware. See the device's user manual for full details.
 
 The [ZXC3](http://www.fruitcake.plus.com/Sinclair/Interface2/Cartridges/Interface2_RC_ZXC3.htm)/[ZXC4](http://www.fruitcake.plus.com/Sinclair/Interface2/Cartridges/Interface2_RC_ZXC4.htm) cartridges are supported from v0.32 onwards. 
@@ -29,6 +31,8 @@ Please consult [Paul Farrow's ZXC4 pages](http://www.fruitcake.plus.com/Sinclair
 The [Dandanator Mini](http://dandare.es/Proyectos_Dandare/ZX_Dandanator!_Mini.html) board is supported officially from v0.35 onwards. The Dandanator ROM generator includes these diagnostics by default, but upgrading can be achieved by supplying the new testrom.bin image via File->Preferences->Dandanator Mini and setting the 'Extra ROM' and associated message. 
 
 Please consult the website linked above for further details (in Spanish).
+
+The [CSS 128K External ROM Board](https://www.sellmyretro.com/offer/details/30496) is supported from v0.37 onwards. As an EPROM blower is required to change images stored on this device's EPROM, please specify at the time of ordering from the vendor that you would like ZX-Diagnostics burned at the time of production if you do not have suitable hardware to do so yourself.
 
 The Diagnostic Board hardware's original layout and gerber files are available at the above
 (archived) link, however these are in the process of being updated for a more modern layout
