@@ -56,6 +56,7 @@ If the display is active, you should see a line of text in the middle briefly, o
 
 The firmware will then execute some memory tests on the lower 16K of RAM which are described below.
 
+If instead, you see a tight rainbow-coloured rolling border along with an unpleasant high pitched shriek from the beeper, then the firmware checksum operation has failed. This is designed to ensure that the diagnostics code is completely accessible, not corrupt and fully addressable by the CPU. If the checksum fails, then either the diagnostic image is corrupt, or (more likely) an address line is stuck low or high. In this case, manual investigation is required that is outside the scope of these tests.
 
 ## Lower RAM testing
 
