@@ -13,17 +13,9 @@ These tests are based on the [ROM based diagnostics](https://github.com/brendana
 
 They are provided in .TAP file format to be loaded directly via an app like TapDancer, Speccy Tape, Tapir etc., or for use with a DivMMC or similar device. The TAP image can be found in the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.36/Release-v0.36.zip), in the TestTape folder.
 
-# How to Build
-
-The test tool is structured such that it can be built using the sjasmplus assembler.
-Assuming sjasmplus is on your path, all that needs to be done is to run the build.bat 
-batch file which will build the diagnostic program, which will be named 'testram.tap'.
-Testram.sjasm is the project file for the assembler if modifications need to be made, 
-in this case some familiarity with the tools must be assumed.
-
 # How to Use
 
-Load the tape image to the machine via whatever means available (audio from PC/Phone, real tape, DivMMC etc). 
+Load the provided 'testram.tap' tape image to the machine via whatever means available (audio from PC/Phone, real tape, DivMMC etc). 
 
 The first thing the program does is to perform a checksum on the test image. This is to verify that any faulty RAM in the memory region between 25000-32767 that the test program occupies cannot affect the results of the testing.
 
