@@ -15,20 +15,7 @@ These tests are based on the [ROM based diagnostics](https://github.com/brendana
 
 They are provided in .TAP file format to be loaded directly via an app like TapDancer, Speccy Tape, Tapir etc., or to be loaded via a mounted filesystem using the Spectranet itself. The TAP image can be found within the release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.33/Release-v0.33.zip), in the Spectranet folder.
 
-# How to Build
-
-The test tool is structured such that it can be built using the sjasmplus assembler.
-Assuming sjasmplus is on your path, all that needs to be done is to run the build.bat
-batch file which will build the diagnostic program, which will be named 'installer.tap'.
-The individual module binaries are output as testmodule1.module and testmodule2.module.
-The tests are split into two ROM modules due to the size of a Spectranet ROM bank being 4k.
-testmodule1.sjasm is the project file for the first, testmodule2.sjasm for the second, and
-installer.sjasm is the project file for the installer itself. if modifications need to be made,
-in this case some familiarity with the tools must be assumed.
-
-# How to Install
-
-There are two ways to install ZX Diagnostics to the Spectranet, using the installer.tap file or by
+There are two ways to install ZX Diagnostics to the Spectranet, using the provided 'installer.tap' file or by
 loading the modules directly using the NMI Manager and ethup.exe tool (which is available [here](http://spectrum.alioth.net/doc/index.php/Ethup))
 
 For the first, either load the tape image directly into the machine as you would with a normal tape file, or
