@@ -5,6 +5,8 @@ By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith.
 
+_This documentation is in the process of being updated for the release of v0.37._
+
 # Introduction
 
 **Important note: The Spectranet diagnostics have been deprecated as of v0.35. The last release to include support is v0.33, release package [here](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.33/Release-v0.33.zip).**
