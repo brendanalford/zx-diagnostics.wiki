@@ -3,6 +3,8 @@ ZX Spectrum Diagnostics
 
 By Brendan Alford (brendanalford@eircom.net)
 
+_This documentation is in the process of being updated for the release of v0.37._
+
 # Frequently Asked Questions
 
 [How do I load zx-diagnostics on a Retroleum SMART Card?](https://github.com/brendanalford/zx-diagnostics/wiki/FAQ#how-do-i-load-zx-diagnostics-on-a-retroleum-smart-card)
