@@ -13,11 +13,11 @@ The Diagnostic Board, as it uses Flash memory, is capable of being programmed in
 
 # How to Use
 
-You'll need either a tape containing an audio version of flashutil.tap, flashutilrom.tap and testrom.tap (both from the release package above), or you'll need to hook up a PC to your Spectrum with a set of audio leads, and use PlayTZX to send those three files to the Spectrum.
+You'll need either a tape containing an audio version of flashutil.tap, flashutilrom.tap and testrom.tap (both from the [release package](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.37/Release-v0.37.zip)), or you'll need to hook up a PC to your Spectrum with a set of audio leads, and use PlayTZX to send those three files to the Spectrum.
 
 Before you plug the board into the Spectrum you want to use to program, set the Spectrum/Flash jumper to SPECTRUM (pins 2 to 3). This means the Spectrum will start with its own ROM. Plug the board into the machine, and power it up. You should see the familiar (c) message (or menu on 128K machines).
 
-If instead you see vertical stripes up the screen - the jumper is on the wrong pins. Power the machine down and move the jumper. (The vertical lines are caused by the Spectrum executing RST #38 instructions - 0xFF - in an infinte loop, and the stack overwriting screen memory. Unused or freshly erased flash memory has the value 0xFF).
+If instead you see vertical stripes up the screen - the jumper is on the wrong pins. Power the machine down and move the jumper. (The vertical lines are caused by the Spectrum executing RST #38 instructions - 0xFF - in an infinite loop, and the stack overwriting screen memory. Unused or freshly erased flash memory has the value 0xFF).
 
 Next, enter:
 
