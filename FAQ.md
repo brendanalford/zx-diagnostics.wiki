@@ -17,7 +17,7 @@ _This documentation is in the process of being updated for the release of v0.37.
 
 The procedure is as follows:
 
-* Copy the testrom.bin file from [the release archive](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.36/Release-v0.36.zip) to the SD card.
+* Copy the testrom.bin file from the [release package](https://github.com/brendanalford/zx-diagnostics/releases/download/v0.37/Release-v0.37.zip) to the SD card.
 * Connect SMART card to Spectrum and set DIP switches as follows (v1 only):
   * DIP 2 - ON (enables Flash write)
   * DIP 3 - OFF (disable boot to diagnostics)
