@@ -62,6 +62,8 @@ The firmware will then execute some memory tests on the lower 16K of RAM which a
 
 If instead, you see a tight rainbow-coloured rolling border along with an unpleasant high pitched shriek from the beeper, then the firmware checksum operation has failed. This is designed to ensure that the diagnostics code is completely accessible, not corrupt and fully addressable by the CPU. If the checksum fails, then either the diagnostic image is corrupt, or (more likely) an address line is stuck low or high. In this case, manual investigation is required that is outside the scope of these tests.
 
+![Screen pattern when the diagnostic integrity checks fail](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/integritytestfail.jpg)
+
 ## Lower RAM testing
 
 As the lower RAM of a Spectrum is used for display, we cannot assume that the machine can produce
