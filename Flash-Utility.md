@@ -5,8 +5,6 @@ By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith.
 
-_This documentation is in the process of being updated for the release of v0.37._
-
 # Introduction
 
 The Diagnostic Board, as it uses Flash memory, is capable of being programmed in-circuit by the Spectrum it is connected to. The Flash utility is provided to aid users in managing ROM images written to the flash memory.
