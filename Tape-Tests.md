@@ -5,8 +5,6 @@ By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith.
 
-_This documentation is in the process of being updated for the release of v0.37._
-
 # Introduction 
 
 These tests are based on the [ROM based diagnostics](https://github.com/brendanalford/zx-diagnostics/wiki/Firmware) and are intended to assist in diagnosing memory problems that may manifest themselves but where the Spectrum itself is partially working (for example, minor screen corruption, ability to run 16K games only etc), and where a device allowing the Spectrum ROM to be replaced or paged out is not available.
