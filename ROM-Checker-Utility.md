@@ -1,7 +1,5 @@
 By Brendan Alford (brendanalford@eircom.net)
 
-_This documentation is in the process of being updated for the release of v0.37._
-
 # Introduction 
 
 If you suspect an issue with the ROM code on your Spectrum, but the machine is otherwise working, you can use the ROM checker utility to verify its correctness. This utility simply runs the same ROM checksum code as found in the main diagnostics to do so, but additionally will print checksum values if the ROM code is corrupt or unrecognized. If the ROM code is valid but is a version not currently supported by zx-diagnostics, these can then be sent to me for inclusion in the next release.
