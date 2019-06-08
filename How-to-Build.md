@@ -2,8 +2,6 @@ By Brendan Alford (brendanalford@eircom.net)
 
 Original version by Dylan Smith.
 
-_This documentation is in the process of being updated for the release of v0.37._
-
 # Building ZX-Diagnostics from Source
 
 Two build platforms are supported for making modifications to ZX-Diagnostics - Windows and Linux. In addition the following tools are prerequisites for the build process:
