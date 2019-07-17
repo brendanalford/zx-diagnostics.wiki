@@ -41,7 +41,7 @@ Currently, the ROM check works by verifying that ROM 0 (the first of four 16K pa
 
 The +3E ROM set has different images to support different types of mass storage device (8-bit IDE, MMC etc), and although these have different checksums in ROM pages 1 and 2, page 0 is identical across all versions. This gives the diagnostics no way to correctly determine what the checksums should be for a given ROM version. 
 
-The 8-bit IDE version is the one currently supported and correctly recognised for versions 1.38 and 1.43, and the equivalent MMC versions will show up as a mismatch. This can be safely ignored.
+The 8-bit IDE version is the one currently supported and correctly recognised for versions 1.38 and 1.43, and the equivalent MMC versions will show up as a mismatch. This error can be safely ignored.
 
 # What are the limitations of the Spectranet and Tape versions of the diagnostics, respectively?
 
