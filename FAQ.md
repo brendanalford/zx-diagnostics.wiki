@@ -9,6 +9,8 @@ By Brendan Alford (brendanalford@eircom.net)
 
 [Why does the ROM test fail when running zx-diagnostics from ZXC3 or ZXC4 devices?](https://github.com/brendanalford/zx-diagnostics/wiki/FAQ#why-does-the-rom-test-fail-when-running-zx-diagnostics-from-zxc3-or-zxc4-devices)
 
+[# I'm running the +3E ROM set and the ROM check is failing]
+
 [What are the limitations of the Spectranet and Tape versions of the diagnostics, respectively?](https://github.com/brendanalford/zx-diagnostics/wiki/FAQ#what-are-the-limitations-of-the-spectranet-and-tape-versions-of-the-diagnostics-respectively)
 
 # How do I load zx-diagnostics on a Retroleum SMART Card?
