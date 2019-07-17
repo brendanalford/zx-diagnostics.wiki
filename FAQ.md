@@ -33,6 +33,14 @@ The procedure is as follows:
 
 This is usually caused by a setting in the ZX ROM Cartridge Creator utility called 'Paging Locked' that is set for each ROM image. It needs to be set to 'None' so that zx-diagnostics can page in and out both its own ROM, and access 128K paging if running on 128K machines.
 
+# I'm running the +3E ROM set and the ROM check is failing
+
+Currently, the ROM check works by verifying that ROM 0 (the first of four 16K pages that can be paged into the +3 ROM address space) matches a known checksum, then using that signature to retrieve the expected checksums for the other three pages. 
+
+The +3E ROM set has different images to support different types of mass storage device (8-bit IDE, MMC etc), and although these have different checksums in ROM pages 1 and 2, page 0 is identical across all versions. This gives the diagnostics no way to correctly determine what the checksums should be for a given ROM version. 
+
+The 8-bit IDE version is the one currently supported and correctly recognised for versions 1.38 and 1.43, and the equivalent MMC versions will show up as a mismatch. This can be safely ignored.
+
 # What are the limitations of the Spectranet and Tape versions of the diagnostics, respectively?
 
 The Spectranet and Tape test versions are limited by various factors, and only include the standard memory test as well as soak test functionality. The following features are not available on either:
