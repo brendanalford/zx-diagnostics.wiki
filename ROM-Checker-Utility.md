@@ -1,4 +1,4 @@
-By Brendan Alford (brendanalford@eircom.net)
+By Brendan Alford (brendan.alford@gmail.com)
 
 # Introduction 
 
