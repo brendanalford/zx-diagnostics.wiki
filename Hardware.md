@@ -1,7 +1,7 @@
 Diagnostic Board Hardware Manual
 ================================
 
-By Brendan Alford (brendanalford@eircom.net)
+By Brendan Alford (brendan.alford@gmail.com)
 
 Original version by Dylan Smith.
 
