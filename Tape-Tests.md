@@ -1,7 +1,7 @@
 ZX Spectrum Diagnostics (Tape Version)
 ======================================
 
-By Brendan Alford (brendanalford@eircom.net)
+By Brendan Alford (brendan.alford@gmail.com)
 
 Original version by Dylan Smith.
 
