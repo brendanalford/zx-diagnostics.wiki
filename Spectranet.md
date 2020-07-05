@@ -1,9 +1,7 @@
 ZX Spectrum Diagnostics (Spectranet Version)
 ============================================
 
-By Brendan Alford (brendanalford@eircom.net)
-
-_This documentation is in the process of being updated for the release of v0.37._
+By Brendan Alford (brendan.alford@gmail.com)
 
 # Introduction
 
