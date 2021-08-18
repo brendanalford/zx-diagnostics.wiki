@@ -32,7 +32,7 @@ There will be eight of these stripes, representing bits 0 to 7 in downward order
 IC's IC6 to IC13 (which are 4116 IC's) in that order. A green stripe indicates a healthy IC, and a red one 
 that a fault was encountered. The computer will then halt.
 
-![A lower RAM failure - stripe indicates a bit 1 failure corresponding to IC7](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/LowerRamFail.jpg)
+![A lower RAM failure - stripe indicates a bit 1 failure corresponding to IC7](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/LowerRamFail.jpg)
 
 **NOTE 1:** If testing a 128K machine, these tests will by default exercise page 5 of RAM. In this case, the memory 
 IC's corresponding to bits 0-7 are as follows:
@@ -50,7 +50,7 @@ IC's corresponding to bits 0-7 are as follows:
 
 **NOTE 2:** If testing an Issue 1 Spectrum, the lower RAM IC's do not have IC designations on the PCB, nor are they in the same layout as in later issues. The layout is as follows:
 
-![Picture of Issue 1 lower RAM location](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Issue1LowerRam.jpg)
+![Picture of Issue 1 lower RAM location](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/Issue1LowerRam.jpg)
 
 ## Further tests
 
@@ -70,11 +70,11 @@ If the machine has been identified via the ROM check as a clone, then the failin
 
 If all 8 upper RAM IC's are found to be faulty, the machine is either a 16K model or has a problem with the upper RAM multiplexer IC's. Information to this effect will be displayed if this occurs.
 
-![Upper RAM failure, bit 4 corresponds to IC19 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/UpperRamFailTape.jpg)
+![Upper RAM failure, bit 4 corresponds to IC19 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/UpperRamFailTape.jpg)
 
 **Note:** If testing an Issue 1 with Sinclair 32K daughterboard, this board again has no IC designations. The diagnostics will identify IC15-IC22 as being faulty, representing bits 0-7 in the same order. These bits map to the physical IC's on the daughterboard as marked below:
 
-![Picture of official Sinclair 32K daughterboard for Issue 1 machines](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Issue1Ram.jpg)
+![Picture of official Sinclair 32K daughterboard for Issue 1 machines](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/Issue1Ram.jpg)
 
 
 
@@ -106,7 +106,7 @@ All tests are executed identically and in the same order as in normal test mode.
 
 Following each successful test iteration, the test program commences the next test iteration after a short delay.
 
-![A successful soak test iteration](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SoakTestTape.jpg)
+![A successful soak test iteration](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/SoakTestTape.jpg)
 
 A failure detected during soak testing will halt testing (except where no upper memory is found 
 working; this will be the case if testing a 16K Spectrum).
