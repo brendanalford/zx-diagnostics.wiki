@@ -60,7 +60,7 @@ The firmware will then execute some memory tests on the lower 16K of RAM which a
 
 If instead, you see a tight rainbow-coloured rolling border along with an unpleasant high pitched shriek from the beeper, then the firmware checksum operation has failed. This is designed to ensure that the diagnostics code is completely accessible, not corrupt and fully addressable by the CPU. If the checksum fails, then either the diagnostic image is corrupt, or (more likely) an address line is stuck low or high. In this case, manual investigation is required that is outside the scope of these tests.
 
-![Screen pattern when the diagnostic integrity checks fail](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/integritytestfail.jpg)
+![Screen pattern when the diagnostic integrity checks fail](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/integritytestfail.jpg)
 
 ## Lower RAM testing
 
@@ -77,7 +77,7 @@ In the screen area, the firmware will attempt to display a message 'RAM FAIL' al
 
 The computer will then halt.
 
-![A lower RAM failure - stripe indicates a bit 1 failure corresponding to IC7](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/LowerRamFail.jpg)
+![A lower RAM failure - stripe indicates a bit 1 failure corresponding to IC7](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/LowerRamFail.jpg)
 
 If a DiagBoard is being used, then the LEDs will be lit to reflect failed memory IC's in the same pattern.
 
@@ -97,7 +97,7 @@ IC's corresponding to bits 0-7 are as follows:
 
 **NOTE 2:** If testing an Issue 1 Spectrum, the lower RAM IC's do not have IC designations on the PCB, nor are they in the same layout as in later issues. The layout is as follows:
 
-![Picture of Issue 1 lower RAM location](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Issue1LowerRam.jpg)
+![Picture of Issue 1 lower RAM location](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/Issue1LowerRam.jpg)
 
 ## Further tests
 
@@ -124,11 +124,11 @@ If the machine has been identified via the ROM check as a clone, then the failin
 
 If all 8 upper RAM IC's are found to be faulty, the machine is either a 16K model or has a problem with the upper RAM multiplexer IC's. Information to this effect will be displayed if this occurs.
 
-![Upper RAM failure, bit 1 corresponds to IC16 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/UpperRamFail.jpg)
+![Upper RAM failure, bit 1 corresponds to IC16 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/UpperRamFail.jpg)
 
 **Note:** If testing an Issue 1 with Sinclair 32K daughterboard, this board again has no IC designations. The diagnostics will identify IC15-IC22 as being faulty, representing bits 0-7 in the same order. These bits map to the physical IC's on the daughterboard as marked below:
 
-![Picture of official Sinclair 32K daughterboard for Issue 1 machines](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Issue1Ram.jpg)
+![Picture of official Sinclair 32K daughterboard for Issue 1 machines](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/Issue1Ram.jpg)
 
 
 ### 128K Tests
@@ -175,7 +175,7 @@ If the repeating tone is not desired, holding down the Q key silences the tone.
 
 Holding down the 'A' key will switch tone generation to the AY chip if present. All three channels are exercised by this test (which is based on [BLITS](http://en.wikipedia.org/wiki/Black_%26_Lane%27s_Ident_Tones_for_Surround)).
 
-![Test card being displayed](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/testcard.jpg)
+![Test card being displayed](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/testcard.jpg)
 
 
 ## Soak Test
@@ -196,7 +196,7 @@ interrupt count test.
 Following each successful test iteration, a message 'Soak test iteration complete' is displayed and
 the firmware commences the next test iteration after a short delay.
 
-![A successful soak test iteration](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SoakTest.jpg)
+![A successful soak test iteration](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/SoakTest.jpg)
 
 If a lower RAM failure is detected, soak test mode is indicated by a narrow yellow border
 stripe at the bottom of the screen.
@@ -248,7 +248,7 @@ If a tape is played back during this test, then black and white loading stripes 
 As with the test card, holding down the Break key (or Caps Shift/Space) will reset to BASIC
 (on appropriate diagnostic hardware) or restart the firmware (other devices).
 
-![ULA test in progress.](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/ulatest.jpg)
+![ULA test in progress.](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/ulatest.jpg)
 
 ## Keyboard Tester
 
