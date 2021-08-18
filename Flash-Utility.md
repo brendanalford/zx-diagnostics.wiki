@@ -31,7 +31,7 @@ Play the flashutil.tap file. Then type LOAD "" CODE again, and play the flashuti
 
 You should now see the following:
 
-![Flash Utility Main Menu](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Flash1.jpg)
+![Flash Utility Main Menu](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/Flash1.jpg)
 
 Now press Enter, then P. A new menu will appear, with a listing of 16K pages. The flash utility is designed
 to live in page 4, so press 4. Now the flash utility is in ROM...
@@ -67,7 +67,7 @@ You can now put any ROM image you like in any of the pages. This can be alternat
 
 As it stands, the flash utility is extremely simple, and doesn't record what you put where, so just keep a note of it. Next some common tasks you may want to do are listed. Most of these are accessed from the Other Options menu by pressing ENTER from the main menu:
 
-![Flash Utility Other Options Menu](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/FlashOtherOptions.jpg)
+![Flash Utility Other Options Menu](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/FlashOtherOptions.jpg)
 
 ## Erasing Sectors
 
@@ -77,7 +77,7 @@ Note that on a 512K chip, each sector is 64K in size, and so covers four 16K pag
 
 To erase a sector, choose item X from the Other Options menu. Then select the sector you wish to delete. The menu looks like this, and reminds you which pages are affected by the sector erase:
 
-![Flash Utility - Erase Sector](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Flash2.jpg)
+![Flash Utility - Erase Sector](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/Flash2.jpg)
 
 Enter the corresponding key, and the erase operation will start. If you erase sector 1, you'll be asked if you want to keep the flash utility, since this lives in page 4 (which is about to get blown away). If you choose Y here, it will copy the contents of page 4 to RAM (at address 32768), erase sector 1, then reprogram page 4 with the flash utility. You will normally want to press Y, unless you're replacing the flash utility with a new version.
 
