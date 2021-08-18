@@ -21,7 +21,7 @@ copy it to a mounted TNFS share and load it by typing:
 
 The installer will confirm whether it is being installed into new available slots or overwriting an existing version of ZX Diagnostics. It will then prompt the user to press P to confirm the installation, any other key will abort.
 
-![ZX Diagnostics being installed to the Spectranet](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SpectranetInstall.jpg)
+![ZX Diagnostics being installed to the Spectranet](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/SpectranetInstall.jpg)
 
 Having confirmed the installation, after a couple of seconds the installer will then confirm that the modules were installed successfully. You may then restart in order to use ZX Diagnostics from the Spectranet.
 
@@ -54,7 +54,7 @@ When powering on a Spectrum with a Spectranet attached, it will go through its u
 
 When the Spectranet ROM module is initialised, it prompts the user to either press T to start a normal (single-pass) test, or to press S to start soak testing. If the user doesn't press either key within a second or so, the module will assume no testing is required and continue initializing the Spectranet to BASIC.
 
-![Spectranet starting up with ZX Diagnostics waiting for a connection](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SpectranetInit.jpg)
+![Spectranet starting up with ZX Diagnostics waiting for a connection](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/SpectranetInit.jpg)
 
 Once a single-pass or soak test option is chosen, the computer will emit a single beep to confirm, and then will await a Telnet connection. You may use the Telnet client of your choice to connect to the host machine using the IP address it is configured with, or optionally you may press L to run the tests locally, where all output will appear on screen.
 
@@ -73,7 +73,7 @@ that a fault was encountered. The computer will then halt.
 
 The tests will additionally attempt to inform the user in the main display area via contrasting attributes of what bit positions in the lower RAM/Page 5 area were found faulty.
 
-![A lower RAM failure - stripe indicates a bit 1 failure corresponding to IC7](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/LowerRamFail.jpg)
+![A lower RAM failure - stripe indicates a bit 1 failure corresponding to IC7](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/LowerRamFail.jpg)
 
 **NOTE 1:** If testing a 128K machine, these tests will by default exercise page 5 of RAM. In this case, the memory
 IC's corresponding to bits 0-7 are as follows:
@@ -91,14 +91,14 @@ IC's corresponding to bits 0-7 are as follows:
 
 **NOTE 2:** If testing an Issue 1 Spectrum, the lower RAM IC's do not have IC designations on the PCB, nor are they in the same layout as in later issues. The layout is as follows:
 
-![Picture of Issue 1 lower RAM location](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Issue1LowerRam.jpg)
+![Picture of Issue 1 lower RAM location](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/Issue1LowerRam.jpg)
 
 ## Further tests
 
 If the lower RAM tests pass, then we have usable RAM in which to produce a display and store some workspace.
 The machine will then clear to a blue screen where results of further tests will be displayed if running locally, or will display some colour bars if running remotely.
 
-![Testcard displayed by ZX Diagnostics when running subsequent tests remotely](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SpectranetRemoteTestcard.jpg)
+![Testcard displayed by ZX Diagnostics when running subsequent tests remotely](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/SpectranetRemoteTestcard.jpg)
 
 The ROM is then checksummed to determine the extent of the remaining memory tests that need to be performed. If the ROM is corrupt in some way, then this test will fail with the message 'Unknown or corrupt ROM' and the user will be prompted to select the type of machine being tested (if in normal mode). If soak testing is enabled, the tests assume a 48K machine.
 
@@ -111,11 +111,11 @@ If the machine has been identified via the ROM check as a clone, then the failin
 
 If all 8 upper RAM IC's are found to be faulty, the machine is either a 16K model or has a problem with the upper RAM multiplexer IC's. Information to this effect will be displayed if this occurs.
 
-![Upper RAM failure, bit 4 corresponds to IC19 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/SpectranetLocalFail.jpg)
+![Upper RAM failure, bit 4 corresponds to IC19 as indicated](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/SpectranetLocalFail.jpg)
 
 **Note:** If testing an Issue 1 with Sinclair 32K daughterboard, this board again has no IC designations. The diagnostics will identify IC15-IC22 as being faulty, representing bits 0-7 in the same order. These bits map to the physical IC's on the daughterboard as marked below:
 
-![Picture of official Sinclair 32K daughterboard for Issue 1 machines](https://github.com/brendanalford/zx-diagnostics/blob/master/wiki/Issue1Ram.jpg)
+![Picture of official Sinclair 32K daughterboard for Issue 1 machines](https://github.com/brendanalford/zx-diagnostics/blob/develop/wiki/Issue1Ram.jpg)
 
 
 
