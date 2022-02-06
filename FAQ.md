@@ -13,6 +13,10 @@ By Brendan Alford (brendan.alford@gmail.com)
 
 [What are the limitations of the Spectranet and Tape versions of the diagnostics, respectively?](https://github.com/brendanalford/zx-diagnostics/wiki/FAQ#what-are-the-limitations-of-the-spectranet-and-tape-versions-of-the-diagnostics-respectively)
 
+# How do I tell which RAM chip has failed if I just get the attribute 'RAM FAIL' message?
+
+This information is contained within the Firmware page. A direct link to it may be found [here](https://github.com/brendanalford/zx-diagnostics/wiki/Firmware#lower-ram-testing).
+
 # How do I load zx-diagnostics on a Retroleum SMART Card?
 
 The procedure is as follows:
