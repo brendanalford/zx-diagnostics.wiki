@@ -6,6 +6,7 @@ By Brendan Alford (brendan.alford@gmail.com)
 # Frequently Asked Questions
 
 [How do I tell which RAM chip has failed if I just get the attribute 'RAM FAIL' message?](https://github.com/brendanalford/zx-diagnostics/wiki/FAQ#how-do-i-tell-which-ram-chip-has-failed-if-i-just-get-the-attribute-ram-fail-message)
+
 [How do I load zx-diagnostics on a Retroleum SMART Card?](https://github.com/brendanalford/zx-diagnostics/wiki/FAQ#how-do-i-load-zx-diagnostics-on-a-retroleum-smart-card)
 
 [Why does the ROM test fail when running zx-diagnostics from ZXC3 or ZXC4 devices?](https://github.com/brendanalford/zx-diagnostics/wiki/FAQ#why-does-the-rom-test-fail-when-running-zx-diagnostics-from-zxc3-or-zxc4-devices)
